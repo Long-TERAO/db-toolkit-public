@@ -1,0 +1,94 @@
+<HVACComponent type="Pump">
+													<ImageRectangle>
+														<ObjectIDs handle="167277" buildingHandle="-1" buildingBlockHandle="-1" zoneHandle="-1" surfaceIndex="-1" openingIndex="-1"></ObjectIDs>
+														<ImageTextureIndex>36</ImageTextureIndex>
+														<MaskTextureIndex>33</MaskTextureIndex>
+														<SelectedImageTextureIndex>37</SelectedImageTextureIndex>
+														<InactiveImageTextureIndex>38</InactiveImageTextureIndex>
+														<Textured>1</Textured>
+														<Masked>1</Masked>
+														<SelectedImage>1</SelectedImage>
+														<InactiveImage>1</InactiveImage>
+														<Color>0</Color>
+														<Active>1</Active>
+														<Vertices>
+															<Point3D>    735.2592937573257359;     567.6230945242814414;       0.0000000000000000</Point3D>
+															<Point3D>    799.2592937573257359;     567.6230945242814414;       0.0000000000000000</Point3D>
+															<Point3D>    799.2592937573257359;     631.6230945242814414;       0.0000000000000000</Point3D>
+															<Point3D>    735.2592937573257359;     631.6230945242814414;       0.0000000000000000</Point3D>
+														</Vertices>
+														<Range>
+															<Org>
+																<Point3D>     16.0000000000000000;      16.0000000000000000;       0.0000000000000000</Point3D>
+															</Org>
+															<End>
+																<Point3D>     48.0000000000000000;      48.0000000000000000;       0.0000000000000000</Point3D>
+															</End>
+														</Range>
+													</ImageRectangle>
+													<ConnectingPlantLoopHandle>167285</ConnectingPlantLoopHandle>
+													<ConnectingAirLoopHandle>-1</ConnectingAirLoopHandle>
+													<LoopType>1</LoopType>
+													<SubLoopType>1</SubLoopType>
+													<PlantLoopType>1</PlantLoopType>
+													<AirLoopDuctType>-1</AirLoopDuctType>
+													<ComponentType>7</ComponentType>
+													<Location>-1</Location>
+													<ConnectionOffset> 20.0000</ConnectionOffset>
+													<Editable>1</Editable>
+													<ZoneBranchFlag>0</ZoneBranchFlag>
+													<Orientation>1</Orientation>
+													<WaterInConnectionOrientation>3</WaterInConnectionOrientation>
+													<WaterOutConnectionOrientation>2</WaterOutConnectionOrientation>
+													<AirInConnectionOrientation>3</AirInConnectionOrientation>
+													<AirOutConnectionOrientation>-1</AirOutConnectionOrientation>
+													<WaterInConnection>1</WaterInConnection>
+													<WaterOutConnection>1</WaterOutConnection>
+													<AirInConnection>0</AirInConnection>
+													<AirOutConnection>0</AirOutConnection>
+													<WaterInConnected>1</WaterInConnected>
+													<WaterOutConnected>1</WaterOutConnected>
+													<AirInConnected>0</AirInConnected>
+													<AirOutConnected>0</AirOutConnected>
+													<FanPlacement>0</FanPlacement>
+													<WaterInConnectionCoordinate>
+															<Point3D>     65.0000000000000000;      32.0000000000000000;       0.0000000000000000</Point3D>
+													</WaterInConnectionCoordinate>
+													<WaterOutConnectionCoordinate>
+															<Point3D>     -2.0000000000000000;      32.0000000000000000;       0.0000000000000000</Point3D>
+													</WaterOutConnectionCoordinate>
+													<AirInConnectionCoordinate>
+															<Point3D>      0.0000000000000000;       0.0000000000000000;       0.0000000000000000</Point3D>
+													</AirInConnectionCoordinate>
+													<AirOutConnectionCoordinate>
+															<Point3D>      0.0000000000000000;       0.0000000000000000;       0.0000000000000000</Point3D>
+													</AirOutConnectionCoordinate>
+													<Attributes>
+														<Attribute name="RT2012Data">UNKNOWN</Attribute>
+														<Attribute name="LoadedFromTemplate">1</Attribute>
+														<Attribute name="ComponentType">Pump:VariableSpeed</Attribute>
+														<Attribute name="Type">2-Variable speed</Attribute>
+														<Attribute name="Title">CHW Loop Supply Pump</Attribute>
+														<Attribute name="WaterSideBranchControlType">Active</Attribute>
+														<Attribute name="WaterInletNodeName">CHW Loop Supply Side Inlet</Attribute>
+														<Attribute name="WaterOutletNodeName">CHW Loop Supply Pump Water Outlet Node</Attribute>
+														<Attribute name="RatedFlowRate">Autosize</Attribute>
+														<Attribute name="RatedPumpHead">0</Attribute>
+														<Attribute name="RatedPowerConsumption">Autosize</Attribute>
+														<Attribute name="MotorEfficiency">.9</Attribute>
+														<Attribute name="FractionOfMotorInefficienciesToFluidStream">0</Attribute>
+														<Attribute name="PumpControlType">2-Intermittent</Attribute>
+														<Attribute name="PumpFlowRateSchedule">2</Attribute>
+														<Attribute name="MinimumFlowRate">0</Attribute>
+														<Attribute name="PumpCoefficient1">0</Attribute>
+														<Attribute name="PumpCoefficient2">1</Attribute>
+														<Attribute name="PumpCoefficient3">0</Attribute>
+														<Attribute name="PumpCoefficient4">0</Attribute>
+														<Attribute name="PumpPartLoadCurveId">25</Attribute>
+														<Attribute name="PumpPartLoadCurveTemplateId">25</Attribute>
+														<Attribute name="AvailabilitySchedule">2</Attribute>
+														<Attribute name="HardSetPumpFlowRate">0</Attribute>
+													</Attributes>
+													<ZoneComponentAttributeList>
+													</ZoneComponentAttributeList>
+											</HVACComponent>

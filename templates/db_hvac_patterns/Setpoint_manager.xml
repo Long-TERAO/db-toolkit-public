@@ -1,0 +1,220 @@
+<HVACComponent type="Setpoint manager">
+													<ImageRectangle>
+														<ObjectIDs handle="167278" buildingHandle="-1" buildingBlockHandle="-1" zoneHandle="-1" surfaceIndex="-1" openingIndex="-1"></ObjectIDs>
+														<ImageTextureIndex>-1</ImageTextureIndex>
+														<MaskTextureIndex>-1</MaskTextureIndex>
+														<SelectedImageTextureIndex>-1</SelectedImageTextureIndex>
+														<InactiveImageTextureIndex>-1</InactiveImageTextureIndex>
+														<Textured>0</Textured>
+														<Masked>0</Masked>
+														<SelectedImage>0</SelectedImage>
+														<InactiveImage>0</InactiveImage>
+														<Color>0</Color>
+														<Active>1</Active>
+														<Vertices>
+															<Point3D>     -1.0000000000000000;      -1.0000000000000000;       0.0000000000000000</Point3D>
+															<Point3D>      1.0000000000000000;      -1.0000000000000000;       0.0000000000000000</Point3D>
+															<Point3D>      1.0000000000000000;       1.0000000000000000;       0.0000000000000000</Point3D>
+															<Point3D>     -1.0000000000000000;       1.0000000000000000;       0.0000000000000000</Point3D>
+														</Vertices>
+														<Range>
+															<Org>
+																<Point3D>      0.0000000000000000;       0.0000000000000000;       0.0000000000000000</Point3D>
+															</Org>
+															<End>
+																<Point3D>      0.0000000000000000;       0.0000000000000000;       0.0000000000000000</Point3D>
+															</End>
+														</Range>
+													</ImageRectangle>
+													<ConnectingPlantLoopHandle>-1</ConnectingPlantLoopHandle>
+													<ConnectingAirLoopHandle>-1</ConnectingAirLoopHandle>
+													<LoopType>1</LoopType>
+													<SubLoopType>1</SubLoopType>
+													<PlantLoopType>1</PlantLoopType>
+													<AirLoopDuctType>-1</AirLoopDuctType>
+													<ComponentType>43</ComponentType>
+													<Location>-1</Location>
+													<ConnectionOffset> 20.0000</ConnectionOffset>
+													<Editable>1</Editable>
+													<ZoneBranchFlag>0</ZoneBranchFlag>
+													<Orientation>-1</Orientation>
+													<WaterInConnectionOrientation>3</WaterInConnectionOrientation>
+													<WaterOutConnectionOrientation>3</WaterOutConnectionOrientation>
+													<AirInConnectionOrientation>3</AirInConnectionOrientation>
+													<AirOutConnectionOrientation>-1</AirOutConnectionOrientation>
+													<WaterInConnection>0</WaterInConnection>
+													<WaterOutConnection>0</WaterOutConnection>
+													<AirInConnection>0</AirInConnection>
+													<AirOutConnection>0</AirOutConnection>
+													<WaterInConnected>0</WaterInConnected>
+													<WaterOutConnected>0</WaterOutConnected>
+													<AirInConnected>0</AirInConnected>
+													<AirOutConnected>0</AirOutConnected>
+													<FanPlacement>0</FanPlacement>
+													<WaterInConnectionCoordinate>
+															<Point3D>      0.0000000000000000;       0.0000000000000000;       0.0000000000000000</Point3D>
+													</WaterInConnectionCoordinate>
+													<WaterOutConnectionCoordinate>
+															<Point3D>      0.0000000000000000;       0.0000000000000000;       0.0000000000000000</Point3D>
+													</WaterOutConnectionCoordinate>
+													<AirInConnectionCoordinate>
+															<Point3D>      0.0000000000000000;       0.0000000000000000;       0.0000000000000000</Point3D>
+													</AirInConnectionCoordinate>
+													<AirOutConnectionCoordinate>
+															<Point3D>      0.0000000000000000;       0.0000000000000000;       0.0000000000000000</Point3D>
+													</AirOutConnectionCoordinate>
+													<Attributes>
+														<Attribute name="RT2012Data">UNKNOWN</Attribute>
+														<Attribute name="LoadedFromTemplate">1</Attribute>
+														<Attribute name="ComponentType">SetpointManager:OutdoorAirReset</Attribute>
+														<Attribute name="Type">10-Outdoor air reset</Attribute>
+														<Attribute name="MinimumSetpointTemperature">11</Attribute>
+														<Attribute name="MaximumSetpointTemperature">16</Attribute>
+														<Attribute name="MinimumSupplyAirTemperature">7</Attribute>
+														<Attribute name="MaximumSupplyAirTemperature">45</Attribute>
+														<Attribute name="Strategy">MaximumTemperature</Attribute>
+														<Attribute name="ControlVariable">1-Temperature</Attribute>
+														<Attribute name="SetpointSchedule">40</Attribute>
+														<Attribute name="Title">CHW Loop Setpoint Manager</Attribute>
+														<Attribute name="SetpointNode">CHW Loop Supply Side Outlet</Attribute>
+														<Attribute name="MinimumSetpointHumidityRatio">.005</Attribute>
+														<Attribute name="MaximumSetpointHumidityRatio">.012</Attribute>
+														<Attribute name="ControlZone">&lt;Select zone&gt;</Attribute>
+														<Attribute name="ControlZoneInletNodeName">UNKNOWN</Attribute>
+														<Attribute name="ControlZoneNodeName">UNKNOWN</Attribute>
+														<Attribute name="LoopName">CHW Loop</Attribute>
+														<Attribute name="SetpointAtOutdoorLowTemperature">12.22</Attribute>
+														<Attribute name="OutdoorLowTemperature">15.56</Attribute>
+														<Attribute name="SetpointAtOutdoorHighTemperature">6.67</Attribute>
+														<Attribute name="OutdoorHighTemperature">26.67</Attribute>
+														<Attribute name="SecondResetRule">0</Attribute>
+														<Attribute name="SecondResetRuleSchedule">2</Attribute>
+														<Attribute name="SecondResetRuleSetpointAtOutdoorLowTemperature">16</Attribute>
+														<Attribute name="SecondResetRuleOutdoorLowTemperature">0</Attribute>
+														<Attribute name="SecondResetRuleSetpointAtOutdoorHighTemperature">12</Attribute>
+														<Attribute name="SecondResetRuleOutdoorHighTemperature">32</Attribute>
+														<Attribute name="ReferenceGroundTemperature">1-Deep</Attribute>
+														<Attribute name="OffsetTemperatureDifference">0</Attribute>
+														<Attribute name="ReferenceTemperatureType">1-Outdoor dry-bulb</Attribute>
+														<Attribute name="AvailabilitySchedule">2</Attribute>
+														<Attribute name="LowSetpointSchedule">6086</Attribute>
+														<Attribute name="HighSetpointSchedule">6085</Attribute>
+													</Attributes>
+													<ZoneComponentAttributeList>
+													</ZoneComponentAttributeList>
+												<Origin>
+														<Point3D>    781.0139342197068117;     531.6592947257596506;       0.0000000000000000</Point3D>
+												</Origin>
+												<ControlPoint>
+														<Point3D>    850.5959642995295553;     651.3737541356877045;       0.0000000000000000</Point3D>
+												</ControlPoint>
+												<UpStreamNode>
+														<Point3D>    750.0522030415241943;     697.8109949649651753;       0.0000000000000000</Point3D>
+												</UpStreamNode>
+												<DownStreamNode>
+														<Point3D>    925.4353166916940836;     562.5824893245267049;       0.0000000000000000</Point3D>
+												</DownStreamNode>
+												<SegmentList>
+													<LineArray>
+														<Line>
+															<ObjectIDs handle="-1" buildingHandle="-1" buildingBlockHandle="-1" zoneHandle="-1" surfaceIndex="-1" openingIndex="-1"></ObjectIDs>
+															<Begin>
+																<Point3D>    850.5959642995295553;     531.6592947257596506;       0.0000000000000000</Point3D>
+															</Begin>
+															<End>
+																<Point3D>    781.0139342197068117;     531.6592947257596506;       0.0000000000000000</Point3D>
+															</End>
+														</Line>
+														<Line>
+															<ObjectIDs handle="-1" buildingHandle="-1" buildingBlockHandle="-1" zoneHandle="-1" surfaceIndex="-1" openingIndex="-1"></ObjectIDs>
+															<Begin>
+																<Point3D>    855.5959642995295553;     641.3737541356877045;       0.0000000000000000</Point3D>
+															</Begin>
+															<End>
+																<Point3D>    845.5959642995295553;     641.3737541356877045;       0.0000000000000000</Point3D>
+															</End>
+														</Line>
+														<Line>
+															<ObjectIDs handle="-1" buildingHandle="-1" buildingBlockHandle="-1" zoneHandle="-1" surfaceIndex="-1" openingIndex="-1"></ObjectIDs>
+															<Begin>
+																<Point3D>    845.5959642995295553;     641.3737541356877045;       0.0000000000000000</Point3D>
+															</Begin>
+															<End>
+																<Point3D>    850.5959642995295553;     651.3737541356877045;       0.0000000000000000</Point3D>
+															</End>
+														</Line>
+														<Line>
+															<ObjectIDs handle="-1" buildingHandle="-1" buildingBlockHandle="-1" zoneHandle="-1" surfaceIndex="-1" openingIndex="-1"></ObjectIDs>
+															<Begin>
+																<Point3D>    850.5959642995295553;     651.3737541356877045;       0.0000000000000000</Point3D>
+															</Begin>
+															<End>
+																<Point3D>    855.5959642995295553;     641.3737541356877045;       0.0000000000000000</Point3D>
+															</End>
+														</Line>
+														<Line>
+															<ObjectIDs handle="-1" buildingHandle="-1" buildingBlockHandle="-1" zoneHandle="-1" surfaceIndex="-1" openingIndex="-1"></ObjectIDs>
+															<Begin>
+																<Point3D>    850.5959642995295553;     641.3737541356877045;       0.0000000000000000</Point3D>
+															</Begin>
+															<End>
+																<Point3D>    850.5959642995295553;     531.6592947257596506;       0.0000000000000000</Point3D>
+															</End>
+														</Line>
+														<Line>
+															<ObjectIDs handle="-1" buildingHandle="-1" buildingBlockHandle="-1" zoneHandle="-1" surfaceIndex="-1" openingIndex="-1"></ObjectIDs>
+															<Begin>
+																<Point3D>    681.0139342197068117;     506.6592947257596506;       0.0000000000000000</Point3D>
+															</Begin>
+															<End>
+																<Point3D>    781.0139342197068117;     506.6592947257596506;       0.0000000000000000</Point3D>
+															</End>
+														</Line>
+														<Line>
+															<ObjectIDs handle="-1" buildingHandle="-1" buildingBlockHandle="-1" zoneHandle="-1" surfaceIndex="-1" openingIndex="-1"></ObjectIDs>
+															<Begin>
+																<Point3D>    781.0139342197068117;     506.6592947257596506;       0.0000000000000000</Point3D>
+															</Begin>
+															<End>
+																<Point3D>    781.0139342197068117;     556.6592947257596506;       0.0000000000000000</Point3D>
+															</End>
+														</Line>
+														<Line>
+															<ObjectIDs handle="-1" buildingHandle="-1" buildingBlockHandle="-1" zoneHandle="-1" surfaceIndex="-1" openingIndex="-1"></ObjectIDs>
+															<Begin>
+																<Point3D>    781.0139342197068117;     556.6592947257596506;       0.0000000000000000</Point3D>
+															</Begin>
+															<End>
+																<Point3D>    681.0139342197068117;     556.6592947257596506;       0.0000000000000000</Point3D>
+															</End>
+														</Line>
+														<Line>
+															<ObjectIDs handle="-1" buildingHandle="-1" buildingBlockHandle="-1" zoneHandle="-1" surfaceIndex="-1" openingIndex="-1"></ObjectIDs>
+															<Begin>
+																<Point3D>    681.0139342197068117;     556.6592947257596506;       0.0000000000000000</Point3D>
+															</Begin>
+															<End>
+																<Point3D>    681.0139342197068117;     506.6592947257596506;       0.0000000000000000</Point3D>
+															</End>
+														</Line>
+														<Line>
+															<ObjectIDs handle="-1" buildingHandle="-1" buildingBlockHandle="-1" zoneHandle="-1" surfaceIndex="-1" openingIndex="-1"></ObjectIDs>
+															<Begin>
+																<Point3D>    681.0139342197068117;     506.6592947257596506;       0.0000000000000000</Point3D>
+															</Begin>
+															<End>
+																<Point3D>    706.0139342197068117;     531.6592947257596506;       0.0000000000000000</Point3D>
+															</End>
+														</Line>
+														<Line>
+															<ObjectIDs handle="-1" buildingHandle="-1" buildingBlockHandle="-1" zoneHandle="-1" surfaceIndex="-1" openingIndex="-1"></ObjectIDs>
+															<Begin>
+																<Point3D>    681.0139342197068117;     556.6592947257596506;       0.0000000000000000</Point3D>
+															</Begin>
+															<End>
+																<Point3D>    706.0139342197068117;     531.6592947257596506;       0.0000000000000000</Point3D>
+															</End>
+														</Line>
+													</LineArray>
+												</SegmentList>
+											</HVACComponent>

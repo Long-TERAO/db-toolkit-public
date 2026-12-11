@@ -1,0 +1,126 @@
+<HVACComponent type="Supply fan">
+															<ImageRectangle>
+																<ObjectIDs handle="167674" buildingHandle="-1" buildingBlockHandle="-1" zoneHandle="-1" surfaceIndex="-1" openingIndex="-1"></ObjectIDs>
+																<ImageTextureIndex>20</ImageTextureIndex>
+																<MaskTextureIndex>21</MaskTextureIndex>
+																<SelectedImageTextureIndex>22</SelectedImageTextureIndex>
+																<InactiveImageTextureIndex>23</InactiveImageTextureIndex>
+																<Textured>1</Textured>
+																<Masked>1</Masked>
+																<SelectedImage>1</SelectedImage>
+																<InactiveImage>1</InactiveImage>
+																<Color>0</Color>
+																<Active>1</Active>
+																<Vertices>
+																	<Point3D>   1445.7105334087964366;    -651.7599052614489210;       0.0000000000000000</Point3D>
+																	<Point3D>   1573.7105334087964366;    -651.7599052614489210;       0.0000000000000000</Point3D>
+																	<Point3D>   1573.7105334087964366;    -523.7599052614489210;       0.0000000000000000</Point3D>
+																	<Point3D>   1445.7105334087964366;    -523.7599052614489210;       0.0000000000000000</Point3D>
+																</Vertices>
+																<Range>
+																	<Org>
+																		<Point3D>     20.0000000000000000;       4.0000000000000000; 1000000000000000019884624838656.0000000000000000</Point3D>
+																	</Org>
+																	<End>
+																		<Point3D>    114.0000000000000000;      88.0000000000000000; -1000000000000000019884624838656.0000000000000000</Point3D>
+																	</End>
+																</Range>
+															</ImageRectangle>
+															<ConnectingPlantLoopHandle>-1</ConnectingPlantLoopHandle>
+															<ConnectingAirLoopHandle>-1</ConnectingAirLoopHandle>
+															<LoopType>0</LoopType>
+															<SubLoopType>-1</SubLoopType>
+															<PlantLoopType>-1</PlantLoopType>
+															<AirLoopDuctType>-1</AirLoopDuctType>
+															<ComponentType>4</ComponentType>
+															<Location>-1</Location>
+															<ConnectionOffset> 20.0000</ConnectionOffset>
+															<Editable>1</Editable>
+															<ZoneBranchFlag>1</ZoneBranchFlag>
+															<Orientation>-1</Orientation>
+															<WaterInConnectionOrientation>3</WaterInConnectionOrientation>
+															<WaterOutConnectionOrientation>3</WaterOutConnectionOrientation>
+															<AirInConnectionOrientation>2</AirInConnectionOrientation>
+															<AirOutConnectionOrientation>-1</AirOutConnectionOrientation>
+															<WaterInConnection>0</WaterInConnection>
+															<WaterOutConnection>0</WaterOutConnection>
+															<AirInConnection>0</AirInConnection>
+															<AirOutConnection>0</AirOutConnection>
+															<WaterInConnected>0</WaterInConnected>
+															<WaterOutConnected>0</WaterOutConnected>
+															<AirInConnected>0</AirInConnected>
+															<AirOutConnected>0</AirOutConnected>
+															<FanPlacement>0</FanPlacement>
+															<WaterInConnectionCoordinate>
+																	<Point3D>      0.0000000000000000;       0.0000000000000000;       0.0000000000000000</Point3D>
+															</WaterInConnectionCoordinate>
+															<WaterOutConnectionCoordinate>
+																	<Point3D>      0.0000000000000000;       0.0000000000000000;       0.0000000000000000</Point3D>
+															</WaterOutConnectionCoordinate>
+															<AirInConnectionCoordinate>
+																	<Point3D>     11.0000000000000000;      64.0000000000000000;       0.0000000000000000</Point3D>
+															</AirInConnectionCoordinate>
+															<AirOutConnectionCoordinate>
+																	<Point3D>    128.0000000000000000;      64.0000000000000000;       0.0000000000000000</Point3D>
+															</AirOutConnectionCoordinate>
+															<Attributes>
+																<Attribute name="RT2012Data">UNKNOWN</Attribute>
+																<Attribute name="LoadedFromTemplate">0</Attribute>
+																<Attribute name="AvailabilitySchedule">10000</Attribute>
+																<Attribute name="ComponentType">Fan:OnOff</Attribute>
+																<Attribute name="Type">3-On/Off</Attribute>
+																<Attribute name="Title">BLOCK1:MEP Fan Coil Unit Supply Fan</Attribute>
+																<Attribute name="AirSideBranchControlType">Active</Attribute>
+																<Attribute name="FanEfficiency">.7</Attribute>
+																<Attribute name="PressureRise">314.2</Attribute>
+																<Attribute name="MaximumFlowRate">Autosize</Attribute>
+																<Attribute name="MotorEfficiency">.9</Attribute>
+																<Attribute name="MotorInAirStreamFraction">1</Attribute>
+																<Attribute name="AirInletNodeName">BLOCK1:MEP Fan Coil Unit Mixed Air Outlet</Attribute>
+																<Attribute name="AirOutletNodeName">BLOCK1:MEP Fan Coil Unit Supply Fan Outlet</Attribute>
+																<Attribute name="EndUseSubCategory">General</Attribute>
+																<Attribute name="MinimumAirFlowRateForFanPower">0</Attribute>
+																<Attribute name="MinimumFlowRateInputMethodForFanPower">2-Fixed flow rate</Attribute>
+																<Attribute name="MinimumFlowFractionForFanPower">0</Attribute>
+																<Attribute name="FanCoefficient1">.00153028</Attribute>
+																<Attribute name="FanCoefficient2">.00520806</Attribute>
+																<Attribute name="FanCoefficient3">1.1086242</Attribute>
+																<Attribute name="FanCoefficient4">-.11635563</Attribute>
+																<Attribute name="FanCoefficient5">0</Attribute>
+																<Attribute name="FanPowerRatioFunctionOfSpeedRatioCurve">3999</Attribute>
+																<Attribute name="FanEfficiencyRatioFunctionOfSpeedRatioCurve">3998</Attribute>
+																<Attribute name="FanPartLoadCurveTemplateId">20</Attribute>
+															</Attributes>
+															<ZoneComponentAttributeList>
+																<HVACAttributeList buildingZoneHandle="16180">
+																	<Attributes>
+																		<Attribute name="RT2012Data">UNKNOWN</Attribute>
+																		<Attribute name="LoadedFromTemplate">0</Attribute>
+																		<Attribute name="AvailabilitySchedule">10000</Attribute>
+																		<Attribute name="ComponentType">Fan:OnOff</Attribute>
+																		<Attribute name="Type">3-On/Off</Attribute>
+																		<Attribute name="Title">BLOCK1:MEP Fan Coil Unit Supply Fan</Attribute>
+																		<Attribute name="AirSideBranchControlType">Active</Attribute>
+																		<Attribute name="FanEfficiency">.7</Attribute>
+																		<Attribute name="PressureRise">314.2</Attribute>
+																		<Attribute name="MaximumFlowRate">Autosize</Attribute>
+																		<Attribute name="MotorEfficiency">.9</Attribute>
+																		<Attribute name="MotorInAirStreamFraction">1</Attribute>
+																		<Attribute name="AirInletNodeName">BLOCK1:MEP Fan Coil Unit Mixed Air Outlet</Attribute>
+																		<Attribute name="AirOutletNodeName">BLOCK1:MEP Fan Coil Unit Supply Fan Outlet</Attribute>
+																		<Attribute name="EndUseSubCategory">General</Attribute>
+																		<Attribute name="MinimumAirFlowRateForFanPower">0</Attribute>
+																		<Attribute name="MinimumFlowRateInputMethodForFanPower">2-Fixed flow rate</Attribute>
+																		<Attribute name="MinimumFlowFractionForFanPower">0</Attribute>
+																		<Attribute name="FanCoefficient1">.00153028</Attribute>
+																		<Attribute name="FanCoefficient2">.00520806</Attribute>
+																		<Attribute name="FanCoefficient3">1.1086242</Attribute>
+																		<Attribute name="FanCoefficient4">-.11635563</Attribute>
+																		<Attribute name="FanCoefficient5">0</Attribute>
+																		<Attribute name="FanPowerRatioFunctionOfSpeedRatioCurve">3999</Attribute>
+																		<Attribute name="FanEfficiencyRatioFunctionOfSpeedRatioCurve">3998</Attribute>
+																		<Attribute name="FanPartLoadCurveTemplateId">20</Attribute>
+																	</Attributes>
+																</HVACAttributeList>
+															</ZoneComponentAttributeList>
+													</HVACComponent>

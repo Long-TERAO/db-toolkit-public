@@ -1,0 +1,204 @@
+{
+ "Mixer": {
+  "file": "Mixer.xml",
+  "element": "HVACComponent",
+  "component_code": "31",
+  "db_version": "7.3.0.043",
+  "source": "Project C user model Comparison.xml",
+  "handles": [
+   "-1"
+  ]
+ },
+ "Splitter": {
+  "file": "Splitter.xml",
+  "element": "HVACComponent",
+  "component_code": "30",
+  "db_version": "7.3.0.043",
+  "source": "Project C user model Comparison.xml",
+  "handles": [
+   "-1"
+  ]
+ },
+ "Pump": {
+  "file": "Pump.xml",
+  "element": "HVACComponent",
+  "component_code": "7",
+  "db_version": "7.3.0.043",
+  "source": "Project C user model Comparison.xml",
+  "handles": [
+   "-1",
+   "167285"
+  ]
+ },
+ "Setpoint manager": {
+  "file": "Setpoint_manager.xml",
+  "element": "HVACComponent",
+  "component_code": "43",
+  "db_version": "7.3.0.043",
+  "source": "Project C user model Comparison.xml",
+  "handles": [
+   "-1"
+  ]
+ },
+ "District cooling": {
+  "file": "District_cooling.xml",
+  "element": "HVACComponent",
+  "component_code": "73",
+  "db_version": "7.3.0.043",
+  "source": "Project C user model Comparison.xml",
+  "handles": [
+   "-1",
+   "167285"
+  ]
+ },
+ "Zone mixer": {
+  "file": "Zone_mixer.xml",
+  "element": "HVACComponent",
+  "component_code": "33",
+  "db_version": "7.3.0.043",
+  "source": "Project C user model Comparison.xml",
+  "handles": [
+   "-1"
+  ]
+ },
+ "Zone splitter": {
+  "file": "Zone_splitter.xml",
+  "element": "HVACComponent",
+  "component_code": "32",
+  "db_version": "7.3.0.043",
+  "source": "Project C user model Comparison.xml",
+  "handles": [
+   "-1"
+  ]
+ },
+ "Unitary system": {
+  "file": "Unitary_system.xml",
+  "element": "HVACComponent",
+  "component_code": "97",
+  "db_version": "7.3.0.043",
+  "source": "Project C user model Comparison.xml",
+  "handles": [
+   "-1",
+   "167285",
+   "168076"
+  ]
+ },
+ "Zone ADU single duct VAV no reheat": {
+  "file": "Zone_ADU_single_duct_VAV_no_reheat.xml",
+  "element": "HVACZoneComponent",
+  "component_code": "27",
+  "db_version": "7.3.0.043",
+  "source": "Project C user model Comparison.xml",
+  "handles": [
+   "-1",
+   "168076"
+  ]
+ },
+ "Zone ADU louvre": {
+  "file": "Zone_ADU_louvre.xml",
+  "element": "HVACComponent",
+  "component_code": "15",
+  "db_version": "7.3.0.043",
+  "source": "Project C user model Comparison.xml",
+  "handles": [
+   "-1"
+  ]
+ },
+ "Zone extract": {
+  "file": "Zone_extract.xml",
+  "element": "HVACZoneComponent",
+  "component_code": "14",
+  "db_version": "7.3.0.043",
+  "source": "Project C user model Comparison.xml",
+  "handles": [
+   "-1",
+   "168076"
+  ]
+ },
+ "Zone fan-coil unit": {
+  "file": "Zone_fan_coil_unit.xml",
+  "element": "HVACZoneComponent",
+  "component_code": "19",
+  "db_version": "7.3.0.043",
+  "source": "Project C user model Comparison.xml",
+  "handles": [
+   "-1",
+   "167285"
+  ]
+ },
+ "Supply fan": {
+  "file": "Supply_fan.xml",
+  "element": "HVACComponent",
+  "component_code": "4",
+  "db_version": "7.3.0.043",
+  "source": "Project C user model Comparison.xml",
+  "handles": [
+   "-1"
+  ]
+ },
+ "Water cooling coil": {
+  "file": "Water_cooling_coil.xml",
+  "element": "HVACComponent",
+  "component_code": "2",
+  "db_version": "7.3.0.043",
+  "source": "Project C user model Comparison.xml",
+  "handles": [
+   "-1",
+   "167285"
+  ]
+ },
+ "Generic heating coil": {
+  "file": "Generic_heating_coil.xml",
+  "element": "HVACComponent",
+  "component_code": "3",
+  "db_version": "7.3.0.043",
+  "source": "Project C final_v6 (electric, unplugged, Off)",
+  "handles": [
+   "-1"
+  ]
+ },
+ "Zone exhaust fan": {
+  "file": "Zone_exhaust_fan.xml",
+  "element": "HVACZoneComponent",
+  "component_code": "65",
+  "db_version": "7.3.0.043",
+  "source": "Project C user model Comparison.xml",
+  "handles": [
+   "-1"
+  ]
+ },
+ "Air handling unit": {
+  "file": "Air_handling_unit.xml",
+  "element": "HVACComponent",
+  "component_code": "9",
+  "db_version": "7.3.0.043",
+  "source": "Project C user model Comparison.xml",
+  "handles": [
+   "-1",
+   "157922",
+   "157972"
+  ]
+ },
+ "Zone ADU parallel PIU": {
+  "file": "Zone_ADU_parallel_PIU.xml",
+  "element": "HVACZoneComponent",
+  "component_code": "22",
+  "db_version": "7.3.0.043",
+  "source": "Project C user model Comparison.xml",
+  "handles": [
+   "-1",
+   "157922"
+  ]
+ },
+ "Zone ADU PIU intake louvre": {
+  "file": "Zone_ADU_PIU_intake_louvre.xml",
+  "element": "HVACComponent",
+  "component_code": "18",
+  "db_version": "7.3.0.043",
+  "source": "Project C user model Comparison.xml",
+  "handles": [
+   "-1",
+   "157922"
+  ]
+ }
+}

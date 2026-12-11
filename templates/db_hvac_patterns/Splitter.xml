@@ -1,0 +1,107 @@
+<HVACComponent type="Splitter">
+														<ImageRectangle>
+															<ObjectIDs handle="167272" buildingHandle="-1" buildingBlockHandle="-1" zoneHandle="-1" surfaceIndex="-1" openingIndex="-1"></ObjectIDs>
+															<ImageTextureIndex>-1</ImageTextureIndex>
+															<MaskTextureIndex>-1</MaskTextureIndex>
+															<SelectedImageTextureIndex>-1</SelectedImageTextureIndex>
+															<InactiveImageTextureIndex>-1</InactiveImageTextureIndex>
+															<Textured>0</Textured>
+															<Masked>0</Masked>
+															<SelectedImage>0</SelectedImage>
+															<InactiveImage>0</InactiveImage>
+															<Color>0</Color>
+															<Active>1</Active>
+															<Vertices>
+																<Point3D>     -1.0000000000000000;      -1.0000000000000000;       0.0000000000000000</Point3D>
+																<Point3D>      1.0000000000000000;      -1.0000000000000000;       0.0000000000000000</Point3D>
+																<Point3D>      1.0000000000000000;       1.0000000000000000;       0.0000000000000000</Point3D>
+																<Point3D>     -1.0000000000000000;       1.0000000000000000;       0.0000000000000000</Point3D>
+															</Vertices>
+															<Range>
+																<Org>
+																	<Point3D>      0.0000000000000000;       0.0000000000000000;       0.0000000000000000</Point3D>
+																</Org>
+																<End>
+																	<Point3D>      0.0000000000000000;       0.0000000000000000;       0.0000000000000000</Point3D>
+																</End>
+															</Range>
+														</ImageRectangle>
+														<ConnectingPlantLoopHandle>-1</ConnectingPlantLoopHandle>
+														<ConnectingAirLoopHandle>-1</ConnectingAirLoopHandle>
+														<LoopType>1</LoopType>
+														<SubLoopType>0</SubLoopType>
+														<PlantLoopType>1</PlantLoopType>
+														<AirLoopDuctType>-1</AirLoopDuctType>
+														<ComponentType>30</ComponentType>
+														<Location>-1</Location>
+														<ConnectionOffset> 20.0000</ConnectionOffset>
+														<Editable>0</Editable>
+														<ZoneBranchFlag>0</ZoneBranchFlag>
+														<Orientation>0</Orientation>
+														<WaterInConnectionOrientation>3</WaterInConnectionOrientation>
+														<WaterOutConnectionOrientation>3</WaterOutConnectionOrientation>
+														<AirInConnectionOrientation>3</AirInConnectionOrientation>
+														<AirOutConnectionOrientation>-1</AirOutConnectionOrientation>
+														<WaterInConnection>0</WaterInConnection>
+														<WaterOutConnection>0</WaterOutConnection>
+														<AirInConnection>0</AirInConnection>
+														<AirOutConnection>0</AirOutConnection>
+														<WaterInConnected>0</WaterInConnected>
+														<WaterOutConnected>0</WaterOutConnected>
+														<AirInConnected>0</AirInConnected>
+														<AirOutConnected>0</AirOutConnected>
+														<FanPlacement>0</FanPlacement>
+														<WaterInConnectionCoordinate>
+																<Point3D>      0.0000000000000000;       0.0000000000000000;       0.0000000000000000</Point3D>
+														</WaterInConnectionCoordinate>
+														<WaterOutConnectionCoordinate>
+																<Point3D>      0.0000000000000000;       0.0000000000000000;       0.0000000000000000</Point3D>
+														</WaterOutConnectionCoordinate>
+														<AirInConnectionCoordinate>
+																<Point3D>      0.0000000000000000;       0.0000000000000000;       0.0000000000000000</Point3D>
+														</AirInConnectionCoordinate>
+														<AirOutConnectionCoordinate>
+																<Point3D>      0.0000000000000000;       0.0000000000000000;       0.0000000000000000</Point3D>
+														</AirOutConnectionCoordinate>
+														<Attributes>
+															<Attribute name="RT2012Data">UNKNOWN</Attribute>
+															<Attribute name="LoadedFromTemplate">1</Attribute>
+															<Attribute name="Title">CHW Loop Demand Splitter</Attribute>
+															<Attribute name="ComponentType">Connector:Splitter</Attribute>
+															<Attribute name="JointConnectionNode">UNKNOWN</Attribute>
+															<Attribute name="AvailabilitySchedule">2</Attribute>
+														</Attributes>
+														<ZoneComponentAttributeList>
+														</ZoneComponentAttributeList>
+													<LoopFlowDirection>-1</LoopFlowDirection>
+													<Origin>
+															<Point3D>    757.3384544442950528;     327.5986260795359613;       0.0000000000000000</Point3D>
+													</Origin>
+														<HVACConnectorNode>
+															<ObjectIDs handle="-1" buildingHandle="-1" buildingBlockHandle="-1" zoneHandle="-1" surfaceIndex="-1" openingIndex="-1"></ObjectIDs>
+															<Name>CHW Loop Demand Side Inlet Branch</Name>
+															<Active>1</Active>
+														</HVACConnectorNode>
+													<BranchConnectionList>
+														<HVACConnectorNode>
+															<ObjectIDs handle="5" buildingHandle="-1" buildingBlockHandle="-1" zoneHandle="-1" surfaceIndex="-1" openingIndex="-1"></ObjectIDs>
+															<Name>UNKNOWN</Name>
+															<Active>1</Active>
+														</HVACConnectorNode>
+														<HVACConnectorNode>
+															<ObjectIDs handle="6" buildingHandle="-1" buildingBlockHandle="-1" zoneHandle="-1" surfaceIndex="-1" openingIndex="-1"></ObjectIDs>
+															<Name>UNKNOWN</Name>
+															<Active>1</Active>
+														</HVACConnectorNode>
+														<HVACConnectorNode>
+															<ObjectIDs handle="7" buildingHandle="-1" buildingBlockHandle="-1" zoneHandle="-1" surfaceIndex="-1" openingIndex="-1"></ObjectIDs>
+															<Name>UNKNOWN</Name>
+															<Active>1</Active>
+														</HVACConnectorNode>
+														<HVACConnectorNode>
+															<ObjectIDs handle="-1" buildingHandle="-1" buildingBlockHandle="-1" zoneHandle="-1" surfaceIndex="-1" openingIndex="-1"></ObjectIDs>
+															<Name>UNKNOWN</Name>
+															<Active>0</Active>
+														</HVACConnectorNode>
+													</BranchConnectionList>
+											</HVACComponent>

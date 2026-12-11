@@ -1,0 +1,260 @@
+<HVACComponent type="Generic heating coil">
+															<ImageRectangle>
+																<ObjectIDs handle="161312" buildingHandle="-1" buildingBlockHandle="-1" zoneHandle="-1" surfaceIndex="-1" openingIndex="-1"></ObjectIDs>
+																<ImageTextureIndex>16</ImageTextureIndex>
+																<MaskTextureIndex>17</MaskTextureIndex>
+																<SelectedImageTextureIndex>18</SelectedImageTextureIndex>
+																<InactiveImageTextureIndex>19</InactiveImageTextureIndex>
+																<Textured>1</Textured>
+																<Masked>1</Masked>
+																<SelectedImage>1</SelectedImage>
+																<InactiveImage>1</InactiveImage>
+																<Color>0</Color>
+																<Active>1</Active>
+																<Vertices>
+																	<Point3D>   1381.7880042353317549;    -630.6682122360557514;       0.0000000000000000</Point3D>
+																	<Point3D>   1445.7880042353317549;    -630.6682122360557514;       0.0000000000000000</Point3D>
+																	<Point3D>   1445.7880042353317549;    -502.6682122360557514;       0.0000000000000000</Point3D>
+																	<Point3D>   1381.7880042353317549;    -502.6682122360557514;       0.0000000000000000</Point3D>
+																</Vertices>
+																<Range>
+																	<Org>
+																		<Point3D>     13.0000000000000000;       6.0000000000000000; 1000000000000000019884624838656.0000000000000000</Point3D>
+																	</Org>
+																	<End>
+																		<Point3D>     48.0000000000000000;     123.0000000000000000; -1000000000000000019884624838656.0000000000000000</Point3D>
+																	</End>
+																</Range>
+															</ImageRectangle>
+															<ConnectingPlantLoopHandle>-1</ConnectingPlantLoopHandle>
+															<ConnectingAirLoopHandle>-1</ConnectingAirLoopHandle>
+															<LoopType>1</LoopType>
+															<SubLoopType>-1</SubLoopType>
+															<PlantLoopType>0</PlantLoopType>
+															<AirLoopDuctType>0</AirLoopDuctType>
+															<ComponentType>3</ComponentType>
+															<Location>-1</Location>
+															<ConnectionOffset> 20.0000</ConnectionOffset>
+															<Editable>1</Editable>
+															<ZoneBranchFlag>1</ZoneBranchFlag>
+															<Orientation>-1</Orientation>
+															<WaterInConnectionOrientation>0</WaterInConnectionOrientation>
+															<WaterOutConnectionOrientation>0</WaterOutConnectionOrientation>
+															<AirInConnectionOrientation>2</AirInConnectionOrientation>
+															<AirOutConnectionOrientation>-1</AirOutConnectionOrientation>
+															<WaterInConnection>0</WaterInConnection>
+															<WaterOutConnection>0</WaterOutConnection>
+															<AirInConnection>0</AirInConnection>
+															<AirOutConnection>0</AirOutConnection>
+															<WaterInConnected>0</WaterInConnected>
+															<WaterOutConnected>0</WaterOutConnected>
+															<AirInConnected>0</AirInConnected>
+															<AirOutConnected>0</AirOutConnected>
+															<FanPlacement>0</FanPlacement>
+															<WaterInConnectionCoordinate>
+																	<Point3D>     42.0000000000000000;     -14.0000000000000000;       0.0000000000000000</Point3D>
+															</WaterInConnectionCoordinate>
+															<WaterOutConnectionCoordinate>
+																	<Point3D>     19.0000000000000000;     -14.0000000000000000;       0.0000000000000000</Point3D>
+															</WaterOutConnectionCoordinate>
+															<AirInConnectionCoordinate>
+																	<Point3D>     -6.0000000000000000;      64.0000000000000000;       0.0000000000000000</Point3D>
+															</AirInConnectionCoordinate>
+															<AirOutConnectionCoordinate>
+																	<Point3D>     67.0000000000000000;      64.0000000000000000;       0.0000000000000000</Point3D>
+															</AirOutConnectionCoordinate>
+															<Attributes>
+																<Attribute name="RT2012Data">UNKNOWN</Attribute>
+																<Attribute name="LoadedFromTemplate">0</Attribute>
+																<Attribute name="AvailabilitySchedule">7</Attribute>
+																<Attribute name="ComponentType">Coil:Heating:Electric</Attribute>
+																<Attribute name="Type">2-Electric</Attribute>
+																<Attribute name="Title">PROJCSTOREXGF:GFMEPROOM Fan Coil Unit Heating Coil</Attribute>
+																<Attribute name="ProcessedFlag">FALSE</Attribute>
+																<Attribute name="WaterSideBranchControlType">Active</Attribute>
+																<Attribute name="AirSideBranchControlType">Passive</Attribute>
+																<Attribute name="AirInletNodeName">UNKNOWN</Attribute>
+																<Attribute name="AirOutletNodeName">UNKNOWN</Attribute>
+																<Attribute name="WaterInletNodeName">UNKNOWN</Attribute>
+																<Attribute name="WaterOutletNodeName">UNKNOWN</Attribute>
+																<Attribute name="UFactorTimesArea">autosize</Attribute>
+																<Attribute name="MaxWaterFlowRate">autosize</Attribute>
+																<Attribute name="InputMethod">2-UFactorTimesAreaAndDesignWaterFlowRate</Attribute>
+																<Attribute name="RatedCapacity">autosize</Attribute>
+																<Attribute name="RatedInletWaterTemperature">80.0</Attribute>
+																<Attribute name="RatedInletAirTemperature">16.0</Attribute>
+																<Attribute name="RatedOutletWaterTemperature">70.0</Attribute>
+																<Attribute name="RatedOutletAirTemperature">35.0</Attribute>
+																<Attribute name="RatedRatioForAirAndWaterConvection">0.5</Attribute>
+																<Attribute name="ControllerType">Controller:WaterCoil</Attribute>
+																<Attribute name="ControllerName">PROJCSTOREXGF:GFMEPROOM Fan Coil Unit Heating Coil Controller</Attribute>
+																<Attribute name="ControlVariable">1-Temperature</Attribute>
+																<Attribute name="ControlAction">1-Normal</Attribute>
+																<Attribute name="ActuatorVariable">1-Flow</Attribute>
+																<Attribute name="ControllerConvergenceTolerance">autosize</Attribute>
+																<Attribute name="MaximumActuatedFlow">autosize</Attribute>
+																<Attribute name="MinimumActuatedFlow">0</Attribute>
+																<Attribute name="SensorNodeName">UNKNOWN</Attribute>
+																<Attribute name="Efficiency">1.0</Attribute>
+																<Attribute name="NominalCapacity">autosize</Attribute>
+																<Attribute name="GasBurnerEfficiency">0.8</Attribute>
+																<Attribute name="ParasiticElectricLoad">0.0</Attribute>
+																<Attribute name="PartLoadFractionCorrelation">0</Attribute>
+																<Attribute name="FuelPartLoadFractionCorrelationCurve">19</Attribute>
+																<Attribute name="ParasiticGasLoad">0.0</Attribute>
+																<Attribute name="FuelType">2-Natural gas</Attribute>
+																<Attribute name="RatedTotalHeatingCapacity">autosize</Attribute>
+																<Attribute name="RatedCOP">3.0</Attribute>
+																<Attribute name="RatedAirFlow">autosize</Attribute>
+																<Attribute name="TotalHeatingCapacityFunctionOfTemperatureCurve">14</Attribute>
+																<Attribute name="TotalHeatingCapacityFunctionOfFlowFractionCurve">15</Attribute>
+																<Attribute name="EnergyInputRatioFunctionOfTemperatureCurve">16</Attribute>
+																<Attribute name="EnergyInputRatioFunctionOfFlowFractionCurve">17</Attribute>
+																<Attribute name="PartLoadFractionCorrelationCurve">1059</Attribute>
+																<Attribute name="DefrostEnergyInputRatioFunctionOfTemperatureCurve">1094</Attribute>
+																<Attribute name="MinimumOutdoorDryBulbTemperatureForCompressorOperation">-8.0</Attribute>
+																<Attribute name="MaximumOutdoorDryBulbTemperatureForDefrostOperation">5.0</Attribute>
+																<Attribute name="CrankcaseHeaterCapacity">0.0</Attribute>
+																<Attribute name="MaximumOutdoorDryBulbTemperatureForCrankcaseHeaterOperation">10.0</Attribute>
+																<Attribute name="DefrostStrategy">1-Resistive</Attribute>
+																<Attribute name="DefrostControl">1-Timed</Attribute>
+																<Attribute name="DefrostTimePeriodFraction">0.058333</Attribute>
+																<Attribute name="ResistiveDefrostHeaterCapacity">autosize</Attribute>
+																<Attribute name="RatedEvaporatorFanPowerPerVolumeFlowRate">773.3</Attribute>
+																<Attribute name="OutdoorDryBulbTemperatureToTurnOnCompressor">5.0</Attribute>
+																<Attribute name="RegionNumberForCalculatingHSPF">4</Attribute>
+																<Attribute name="RatedAirFlowRate">autosize</Attribute>
+																<Attribute name="RatedWaterFlowRate">autosize</Attribute>
+																<Attribute name="EquationFitGrossRatedHeatingCapacity">autosize</Attribute>
+																<Attribute name="RatedHeatingCoefficientOfPerformance">3.167053691</Attribute>
+																<Attribute name="HeatingCapacityCoefficient1">-5.50102734</Attribute>
+																<Attribute name="HeatingCapacityCoefficient2">-0.96688754</Attribute>
+																<Attribute name="HeatingCapacityCoefficient3">7.70755007</Attribute>
+																<Attribute name="HeatingCapacityCoefficient4">0.031928881</Attribute>
+																<Attribute name="HeatingCapacityCoefficient5">0.028112522</Attribute>
+																<Attribute name="HeatingPowerConsumptionCoefficient1">-7.47517858</Attribute>
+																<Attribute name="HeatingPowerConsumptionCoefficient2">6.40876653</Attribute>
+																<Attribute name="HeatingPowerConsumptionCoefficient3">1.99711665</Attribute>
+																<Attribute name="HeatingPowerConsumptionCoefficient4">-0.050682973</Attribute>
+																<Attribute name="HeatingPowerConsumptionCoefficient5">0.011385145</Attribute>
+																<Attribute name="CompressorType">1-Scroll</Attribute>
+																<Attribute name="RefrigerantType">1-R22</Attribute>
+																<Attribute name="DesignSourceSideFlowRate">0.0015</Attribute>
+																<Attribute name="ParameterEstimationGrossRatedHeatingCapacity">38000.00</Attribute>
+																<Attribute name="HighPressureCutOff">3000000.00</Attribute>
+																<Attribute name="LowPressureCutOff">0.00</Attribute>
+																<Attribute name="LoadSideTotalHeatTransferCoefficient">5795.05</Attribute>
+																<Attribute name="SuperheatTemperatureAtTheEvaporatorOutlet">1.57066</Attribute>
+																<Attribute name="CompressorPowerLoss">3913.38</Attribute>
+																<Attribute name="CompressorEfficiency">1.26356</Attribute>
+																<Attribute name="CompressorPistonDisplacement">0.1</Attribute>
+																<Attribute name="CompressorSuctionDischargePressureDrop">100.0</Attribute>
+																<Attribute name="CompressorClearanceFactor">0.1</Attribute>
+																<Attribute name="RefrigerantVolumeFlowRate">0.00699573</Attribute>
+																<Attribute name="VolumeRatio">4.96167</Attribute>
+																<Attribute name="LeakRateCoefficient">0.0000020775</Attribute>
+																<Attribute name="SourceSideHeatTransferCoefficient">4003.22</Attribute>
+																<Attribute name="SourceSideHeatTransferResistance1">0.01</Attribute>
+																<Attribute name="SourceSideHeatTransferResistance2">0.00111</Attribute>
+																<Attribute name="LoopFluidType">1-Water</Attribute>
+															</Attributes>
+															<ZoneComponentAttributeList>
+																<HVACAttributeList buildingZoneHandle="17842">
+																	<Attributes>
+																		<Attribute name="RT2012Data">UNKNOWN</Attribute>
+																		<Attribute name="LoadedFromTemplate">0</Attribute>
+																		<Attribute name="AvailabilitySchedule">7</Attribute>
+																		<Attribute name="ComponentType">Coil:Heating:Electric</Attribute>
+																		<Attribute name="Type">2-Electric</Attribute>
+																		<Attribute name="Title">PROJCSTOREXGF:GFMEPROOM Fan Coil Unit Heating Coil</Attribute>
+																		<Attribute name="ProcessedFlag">FALSE</Attribute>
+																		<Attribute name="WaterSideBranchControlType">Active</Attribute>
+																		<Attribute name="AirSideBranchControlType">Passive</Attribute>
+																		<Attribute name="AirInletNodeName">UNKNOWN</Attribute>
+																		<Attribute name="AirOutletNodeName">UNKNOWN</Attribute>
+																		<Attribute name="WaterInletNodeName">UNKNOWN</Attribute>
+																		<Attribute name="WaterOutletNodeName">UNKNOWN</Attribute>
+																		<Attribute name="UFactorTimesArea">autosize</Attribute>
+																		<Attribute name="MaxWaterFlowRate">autosize</Attribute>
+																		<Attribute name="InputMethod">2-UFactorTimesAreaAndDesignWaterFlowRate</Attribute>
+																		<Attribute name="RatedCapacity">autosize</Attribute>
+																		<Attribute name="RatedInletWaterTemperature">80.0</Attribute>
+																		<Attribute name="RatedInletAirTemperature">16.0</Attribute>
+																		<Attribute name="RatedOutletWaterTemperature">70.0</Attribute>
+																		<Attribute name="RatedOutletAirTemperature">35.0</Attribute>
+																		<Attribute name="RatedRatioForAirAndWaterConvection">0.5</Attribute>
+																		<Attribute name="ControllerType">Controller:WaterCoil</Attribute>
+																		<Attribute name="ControllerName">PROJCSTOREXGF:GFMEPROOM Fan Coil Unit Heating Coil Controller</Attribute>
+																		<Attribute name="ControlVariable">1-Temperature</Attribute>
+																		<Attribute name="ControlAction">1-Normal</Attribute>
+																		<Attribute name="ActuatorVariable">1-Flow</Attribute>
+																		<Attribute name="ControllerConvergenceTolerance">autosize</Attribute>
+																		<Attribute name="MaximumActuatedFlow">autosize</Attribute>
+																		<Attribute name="MinimumActuatedFlow">0</Attribute>
+																		<Attribute name="SensorNodeName">UNKNOWN</Attribute>
+																		<Attribute name="Efficiency">1.0</Attribute>
+																		<Attribute name="NominalCapacity">autosize</Attribute>
+																		<Attribute name="GasBurnerEfficiency">0.8</Attribute>
+																		<Attribute name="ParasiticElectricLoad">0.0</Attribute>
+																		<Attribute name="PartLoadFractionCorrelation">0</Attribute>
+																		<Attribute name="FuelPartLoadFractionCorrelationCurve">19</Attribute>
+																		<Attribute name="ParasiticGasLoad">0.0</Attribute>
+																		<Attribute name="FuelType">2-Natural gas</Attribute>
+																		<Attribute name="RatedTotalHeatingCapacity">autosize</Attribute>
+																		<Attribute name="RatedCOP">3.0</Attribute>
+																		<Attribute name="RatedAirFlow">autosize</Attribute>
+																		<Attribute name="TotalHeatingCapacityFunctionOfTemperatureCurve">14</Attribute>
+																		<Attribute name="TotalHeatingCapacityFunctionOfFlowFractionCurve">15</Attribute>
+																		<Attribute name="EnergyInputRatioFunctionOfTemperatureCurve">16</Attribute>
+																		<Attribute name="EnergyInputRatioFunctionOfFlowFractionCurve">17</Attribute>
+																		<Attribute name="PartLoadFractionCorrelationCurve">1059</Attribute>
+																		<Attribute name="DefrostEnergyInputRatioFunctionOfTemperatureCurve">1094</Attribute>
+																		<Attribute name="MinimumOutdoorDryBulbTemperatureForCompressorOperation">-8.0</Attribute>
+																		<Attribute name="MaximumOutdoorDryBulbTemperatureForDefrostOperation">5.0</Attribute>
+																		<Attribute name="CrankcaseHeaterCapacity">0.0</Attribute>
+																		<Attribute name="MaximumOutdoorDryBulbTemperatureForCrankcaseHeaterOperation">10.0</Attribute>
+																		<Attribute name="DefrostStrategy">1-Resistive</Attribute>
+																		<Attribute name="DefrostControl">1-Timed</Attribute>
+																		<Attribute name="DefrostTimePeriodFraction">0.058333</Attribute>
+																		<Attribute name="ResistiveDefrostHeaterCapacity">autosize</Attribute>
+																		<Attribute name="RatedEvaporatorFanPowerPerVolumeFlowRate">773.3</Attribute>
+																		<Attribute name="OutdoorDryBulbTemperatureToTurnOnCompressor">5.0</Attribute>
+																		<Attribute name="RegionNumberForCalculatingHSPF">4</Attribute>
+																		<Attribute name="RatedAirFlowRate">autosize</Attribute>
+																		<Attribute name="RatedWaterFlowRate">autosize</Attribute>
+																		<Attribute name="EquationFitGrossRatedHeatingCapacity">autosize</Attribute>
+																		<Attribute name="RatedHeatingCoefficientOfPerformance">3.167053691</Attribute>
+																		<Attribute name="HeatingCapacityCoefficient1">-5.50102734</Attribute>
+																		<Attribute name="HeatingCapacityCoefficient2">-0.96688754</Attribute>
+																		<Attribute name="HeatingCapacityCoefficient3">7.70755007</Attribute>
+																		<Attribute name="HeatingCapacityCoefficient4">0.031928881</Attribute>
+																		<Attribute name="HeatingCapacityCoefficient5">0.028112522</Attribute>
+																		<Attribute name="HeatingPowerConsumptionCoefficient1">-7.47517858</Attribute>
+																		<Attribute name="HeatingPowerConsumptionCoefficient2">6.40876653</Attribute>
+																		<Attribute name="HeatingPowerConsumptionCoefficient3">1.99711665</Attribute>
+																		<Attribute name="HeatingPowerConsumptionCoefficient4">-0.050682973</Attribute>
+																		<Attribute name="HeatingPowerConsumptionCoefficient5">0.011385145</Attribute>
+																		<Attribute name="CompressorType">1-Scroll</Attribute>
+																		<Attribute name="RefrigerantType">1-R22</Attribute>
+																		<Attribute name="DesignSourceSideFlowRate">0.0015</Attribute>
+																		<Attribute name="ParameterEstimationGrossRatedHeatingCapacity">38000.00</Attribute>
+																		<Attribute name="HighPressureCutOff">3000000.00</Attribute>
+																		<Attribute name="LowPressureCutOff">0.00</Attribute>
+																		<Attribute name="LoadSideTotalHeatTransferCoefficient">5795.05</Attribute>
+																		<Attribute name="SuperheatTemperatureAtTheEvaporatorOutlet">1.57066</Attribute>
+																		<Attribute name="CompressorPowerLoss">3913.38</Attribute>
+																		<Attribute name="CompressorEfficiency">1.26356</Attribute>
+																		<Attribute name="CompressorPistonDisplacement">0.1</Attribute>
+																		<Attribute name="CompressorSuctionDischargePressureDrop">100.0</Attribute>
+																		<Attribute name="CompressorClearanceFactor">0.1</Attribute>
+																		<Attribute name="RefrigerantVolumeFlowRate">0.00699573</Attribute>
+																		<Attribute name="VolumeRatio">4.96167</Attribute>
+																		<Attribute name="LeakRateCoefficient">0.0000020775</Attribute>
+																		<Attribute name="SourceSideHeatTransferCoefficient">4003.22</Attribute>
+																		<Attribute name="SourceSideHeatTransferResistance1">0.01</Attribute>
+																		<Attribute name="SourceSideHeatTransferResistance2">0.00111</Attribute>
+																		<Attribute name="LoopFluidType">1-Water</Attribute>
+																	</Attributes>
+																</HVACAttributeList>
+															</ZoneComponentAttributeList>
+													</HVACComponent>

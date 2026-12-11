@@ -1,0 +1,919 @@
+<HVACZoneComponent type="Zone ADU parallel PIU">
+												<ImageRectangle>
+													<ObjectIDs handle="157917" buildingHandle="-1" buildingBlockHandle="-1" zoneHandle="-1" surfaceIndex="-1" openingIndex="-1"></ObjectIDs>
+													<ImageTextureIndex>-1</ImageTextureIndex>
+													<MaskTextureIndex>-1</MaskTextureIndex>
+													<SelectedImageTextureIndex>-1</SelectedImageTextureIndex>
+													<InactiveImageTextureIndex>-1</InactiveImageTextureIndex>
+													<Textured>0</Textured>
+													<Masked>0</Masked>
+													<SelectedImage>0</SelectedImage>
+													<InactiveImage>0</InactiveImage>
+													<Color>0</Color>
+													<Active>1</Active>
+													<Vertices>
+														<Point3D>     -1.0000000000000000;      -1.0000000000000000;       0.0000000000000000</Point3D>
+														<Point3D>      1.0000000000000000;      -1.0000000000000000;       0.0000000000000000</Point3D>
+														<Point3D>      1.0000000000000000;       1.0000000000000000;       0.0000000000000000</Point3D>
+														<Point3D>     -1.0000000000000000;       1.0000000000000000;       0.0000000000000000</Point3D>
+													</Vertices>
+													<Range>
+														<Org>
+															<Point3D>      0.0000000000000000;       0.0000000000000000;       0.0000000000000000</Point3D>
+														</Org>
+														<End>
+															<Point3D>    257.5000000000000000;     128.0000000000000000;       0.0000000000000000</Point3D>
+														</End>
+													</Range>
+												</ImageRectangle>
+												<ConnectingPlantLoopHandle>-1</ConnectingPlantLoopHandle>
+												<ConnectingAirLoopHandle>-1</ConnectingAirLoopHandle>
+												<LoopType>0</LoopType>
+												<SubLoopType>-1</SubLoopType>
+												<PlantLoopType>-1</PlantLoopType>
+												<AirLoopDuctType>-1</AirLoopDuctType>
+												<ComponentType>22</ComponentType>
+												<Location>4</Location>
+												<ConnectionOffset> 20.0000</ConnectionOffset>
+												<Editable>1</Editable>
+												<ZoneBranchFlag>1</ZoneBranchFlag>
+												<Orientation>-1</Orientation>
+												<WaterInConnectionOrientation>3</WaterInConnectionOrientation>
+												<WaterOutConnectionOrientation>3</WaterOutConnectionOrientation>
+												<AirInConnectionOrientation>3</AirInConnectionOrientation>
+												<AirOutConnectionOrientation>-1</AirOutConnectionOrientation>
+												<WaterInConnection>0</WaterInConnection>
+												<WaterOutConnection>0</WaterOutConnection>
+												<AirInConnection>0</AirInConnection>
+												<AirOutConnection>0</AirOutConnection>
+												<WaterInConnected>0</WaterInConnected>
+												<WaterOutConnected>0</WaterOutConnected>
+												<AirInConnected>0</AirInConnected>
+												<AirOutConnected>0</AirOutConnected>
+												<FanPlacement>0</FanPlacement>
+												<WaterInConnectionCoordinate>
+														<Point3D>      0.0000000000000000;       0.0000000000000000;       0.0000000000000000</Point3D>
+												</WaterInConnectionCoordinate>
+												<WaterOutConnectionCoordinate>
+														<Point3D>      0.0000000000000000;       0.0000000000000000;       0.0000000000000000</Point3D>
+												</WaterOutConnectionCoordinate>
+												<AirInConnectionCoordinate>
+														<Point3D>      0.0000000000000000;       0.0000000000000000;       0.0000000000000000</Point3D>
+												</AirInConnectionCoordinate>
+												<AirOutConnectionCoordinate>
+														<Point3D>      0.0000000000000000;       0.0000000000000000;       0.0000000000000000</Point3D>
+												</AirOutConnectionCoordinate>
+												<Attributes>
+													<Attribute name="RT2012Data">UNKNOWN</Attribute>
+													<Attribute name="LoadedFromTemplate">1</Attribute>
+													<Attribute name="Title">BLOCK1:BOH Parallel PIU</Attribute>
+													<Attribute name="AvailabilitySchedule">10000</Attribute>
+													<Attribute name="AirDistributionUnitName">BLOCK1:BOH Parallel PIU ADU</Attribute>
+													<Attribute name="ZoneEquipmentObjectType">ZoneHVAC:AirDistributionUnit</Attribute>
+													<Attribute name="AirDistributionUnitOutletNodeName">BLOCK1:BOH Parallel PIU Supply Outlet</Attribute>
+													<Attribute name="UpstreamNominalLeakageFraction">0.0</Attribute>
+													<Attribute name="DownstreamNominalLeakageFraction">0.0</Attribute>
+													<Attribute name="ComponentType">AirTerminal:SingleDuct:ParallelPIU:Reheat</Attribute>
+													<Attribute name="MaximumPrimaryAirFlowRate">autosize</Attribute>
+													<Attribute name="MaximumSecondaryAirFlowRate">autosize</Attribute>
+													<Attribute name="MinimumPrimaryAirFlowFraction">autosize</Attribute>
+													<Attribute name="FanOnFlowFraction">autosize</Attribute>
+													<Attribute name="AirInletNodeName">Air Loop Zone Splitter Outlet Node 3</Attribute>
+													<Attribute name="SecondaryAirInletNodeName">BLOCK1:BOH Parallel PIU PIU Secondary From Zone</Attribute>
+													<Attribute name="AirOutletNodeName">BLOCK1:BOH Parallel PIU Supply Outlet</Attribute>
+													<Attribute name="ReheatCoilAirInletNodeName">BLOCK1:BOH Parallel PIU PIU Mixer Outlet</Attribute>
+													<Attribute name="ZoneMixerName">BLOCK1:BOH Parallel PIU Zone Mixer</Attribute>
+													<Attribute name="MaximumHotWaterFlowRate">autosize</Attribute>
+													<Attribute name="MinimumHotWaterFlowRate">0.0</Attribute>
+													<Attribute name="HeatingCoilMediumInletNodeName"></Attribute>
+													<Attribute name="ConvergenceTolerance">0.001</Attribute>
+													<Attribute name="MixerOutletNodeName">BLOCK1:BOH Parallel PIU PIU Mixer Outlet</Attribute>
+													<Attribute name="MixerFirstInletNodeName">Air Loop Zone Splitter Outlet Node 3</Attribute>
+													<Attribute name="MixerSecondInletNodeName">BLOCK1:BOH Parallel PIU Supply Fan Outlet</Attribute>
+													<Attribute name="HeatingFractionSchedule">8062</Attribute>
+													<Attribute name="CoolingFractionSchedule">8061</Attribute>
+													<Attribute name="HeatingPriority">1</Attribute>
+													<Attribute name="CoolingPriority">1</Attribute>
+												</Attributes>
+												<ZoneComponentAttributeList>
+													<HVACAttributeList buildingZoneHandle="17114">
+														<Attributes>
+															<Attribute name="RT2012Data">UNKNOWN</Attribute>
+															<Attribute name="LoadedFromTemplate">1</Attribute>
+															<Attribute name="Title">BLOCK1:SALES Parallel PIU</Attribute>
+															<Attribute name="AvailabilitySchedule">10000</Attribute>
+															<Attribute name="AirDistributionUnitName">BLOCK1:SALES Parallel PIU ADU</Attribute>
+															<Attribute name="ZoneEquipmentObjectType">ZoneHVAC:AirDistributionUnit</Attribute>
+															<Attribute name="AirDistributionUnitOutletNodeName">BLOCK1:SALES Parallel PIU Supply Outlet</Attribute>
+															<Attribute name="UpstreamNominalLeakageFraction">0.0</Attribute>
+															<Attribute name="DownstreamNominalLeakageFraction">0.0</Attribute>
+															<Attribute name="ComponentType">AirTerminal:SingleDuct:ParallelPIU:Reheat</Attribute>
+															<Attribute name="MaximumPrimaryAirFlowRate">autosize</Attribute>
+															<Attribute name="MaximumSecondaryAirFlowRate">autosize</Attribute>
+															<Attribute name="MinimumPrimaryAirFlowFraction">autosize</Attribute>
+															<Attribute name="FanOnFlowFraction">autosize</Attribute>
+															<Attribute name="AirInletNodeName">Air Loop Zone Splitter Outlet Node 2</Attribute>
+															<Attribute name="SecondaryAirInletNodeName">BLOCK1:SALES Parallel PIU PIU Secondary From Zone</Attribute>
+															<Attribute name="AirOutletNodeName">BLOCK1:SALES Parallel PIU Supply Outlet</Attribute>
+															<Attribute name="ReheatCoilAirInletNodeName">BLOCK1:SALES Parallel PIU PIU Mixer Outlet</Attribute>
+															<Attribute name="ZoneMixerName">BLOCK1:SALES Parallel PIU Zone Mixer</Attribute>
+															<Attribute name="MaximumHotWaterFlowRate">autosize</Attribute>
+															<Attribute name="MinimumHotWaterFlowRate">0.0</Attribute>
+															<Attribute name="HeatingCoilMediumInletNodeName"></Attribute>
+															<Attribute name="ConvergenceTolerance">0.001</Attribute>
+															<Attribute name="MixerOutletNodeName">BLOCK1:SALES Parallel PIU PIU Mixer Outlet</Attribute>
+															<Attribute name="MixerFirstInletNodeName">Air Loop Zone Splitter Outlet Node 2</Attribute>
+															<Attribute name="MixerSecondInletNodeName">BLOCK1:SALES Parallel PIU Supply Fan Outlet</Attribute>
+															<Attribute name="HeatingFractionSchedule">8062</Attribute>
+															<Attribute name="CoolingFractionSchedule">8061</Attribute>
+															<Attribute name="HeatingPriority">1</Attribute>
+															<Attribute name="CoolingPriority">1</Attribute>
+														</Attributes>
+													</HVACAttributeList>
+													<HVACAttributeList buildingZoneHandle="16445">
+														<Attributes>
+															<Attribute name="RT2012Data">UNKNOWN</Attribute>
+															<Attribute name="LoadedFromTemplate">1</Attribute>
+															<Attribute name="Title">BLOCK1:BOH Parallel PIU</Attribute>
+															<Attribute name="AvailabilitySchedule">10000</Attribute>
+															<Attribute name="AirDistributionUnitName">BLOCK1:BOH Parallel PIU ADU</Attribute>
+															<Attribute name="ZoneEquipmentObjectType">ZoneHVAC:AirDistributionUnit</Attribute>
+															<Attribute name="AirDistributionUnitOutletNodeName">BLOCK1:BOH Parallel PIU Supply Outlet</Attribute>
+															<Attribute name="UpstreamNominalLeakageFraction">0.0</Attribute>
+															<Attribute name="DownstreamNominalLeakageFraction">0.0</Attribute>
+															<Attribute name="ComponentType">AirTerminal:SingleDuct:ParallelPIU:Reheat</Attribute>
+															<Attribute name="MaximumPrimaryAirFlowRate">autosize</Attribute>
+															<Attribute name="MaximumSecondaryAirFlowRate">autosize</Attribute>
+															<Attribute name="MinimumPrimaryAirFlowFraction">autosize</Attribute>
+															<Attribute name="FanOnFlowFraction">autosize</Attribute>
+															<Attribute name="AirInletNodeName">Air Loop Zone Splitter Outlet Node 3</Attribute>
+															<Attribute name="SecondaryAirInletNodeName">BLOCK1:BOH Parallel PIU PIU Secondary From Zone</Attribute>
+															<Attribute name="AirOutletNodeName">BLOCK1:BOH Parallel PIU Supply Outlet</Attribute>
+															<Attribute name="ReheatCoilAirInletNodeName">BLOCK1:BOH Parallel PIU PIU Mixer Outlet</Attribute>
+															<Attribute name="ZoneMixerName">BLOCK1:BOH Parallel PIU Zone Mixer</Attribute>
+															<Attribute name="MaximumHotWaterFlowRate">autosize</Attribute>
+															<Attribute name="MinimumHotWaterFlowRate">0.0</Attribute>
+															<Attribute name="HeatingCoilMediumInletNodeName"></Attribute>
+															<Attribute name="ConvergenceTolerance">0.001</Attribute>
+															<Attribute name="MixerOutletNodeName">BLOCK1:BOH Parallel PIU PIU Mixer Outlet</Attribute>
+															<Attribute name="MixerFirstInletNodeName">Air Loop Zone Splitter Outlet Node 3</Attribute>
+															<Attribute name="MixerSecondInletNodeName">BLOCK1:BOH Parallel PIU Supply Fan Outlet</Attribute>
+															<Attribute name="HeatingFractionSchedule">8062</Attribute>
+															<Attribute name="CoolingFractionSchedule">8061</Attribute>
+															<Attribute name="HeatingPriority">1</Attribute>
+															<Attribute name="CoolingPriority">1</Attribute>
+														</Attributes>
+													</HVACAttributeList>
+												</ZoneComponentAttributeList>
+											<Width>257.5000</Width>
+											<Height>128.0000</Height>
+											<MixingBoxWidth>  0.0000</MixingBoxWidth>
+											<Origin>
+													<Point3D>    934.6119869625864567;    -587.7599052614489210;       0.0000000000000000</Point3D>
+											</Origin>
+										<SupplyDiffuser>
+													<ImageRectangle>
+														<ObjectIDs handle="-1" buildingHandle="-1" buildingBlockHandle="-1" zoneHandle="-1" surfaceIndex="-1" openingIndex="-1"></ObjectIDs>
+														<ImageTextureIndex>69</ImageTextureIndex>
+														<MaskTextureIndex>70</MaskTextureIndex>
+														<SelectedImageTextureIndex>71</SelectedImageTextureIndex>
+														<InactiveImageTextureIndex>72</InactiveImageTextureIndex>
+														<Textured>1</Textured>
+														<Masked>1</Masked>
+														<SelectedImage>1</SelectedImage>
+														<InactiveImage>1</InactiveImage>
+														<Color>0</Color>
+														<Active>1</Active>
+														<Vertices>
+															<Point3D>    870.6119869625864567;    -651.7599052614489210;       0.0000000000000000</Point3D>
+															<Point3D>    998.6119869625864567;    -651.7599052614489210;       0.0000000000000000</Point3D>
+															<Point3D>    998.6119869625864567;    -523.7599052614489210;       0.0000000000000000</Point3D>
+															<Point3D>    870.6119869625864567;    -523.7599052614489210;       0.0000000000000000</Point3D>
+														</Vertices>
+														<Range>
+															<Org>
+																<Point3D>     49.0000000000000000;       4.0000000000000000;       0.0000000000000000</Point3D>
+															</Org>
+															<End>
+																<Point3D>     78.0000000000000000;     125.0000000000000000;       0.0000000000000000</Point3D>
+															</End>
+														</Range>
+													</ImageRectangle>
+													<ConnectingPlantLoopHandle>-1</ConnectingPlantLoopHandle>
+													<ConnectingAirLoopHandle>-1</ConnectingAirLoopHandle>
+													<LoopType>3</LoopType>
+													<SubLoopType>-1</SubLoopType>
+													<PlantLoopType>-1</PlantLoopType>
+													<AirLoopDuctType>-1</AirLoopDuctType>
+													<ComponentType>-1</ComponentType>
+													<Location>-1</Location>
+													<ConnectionOffset> 20.0000</ConnectionOffset>
+													<Editable>1</Editable>
+													<ZoneBranchFlag>0</ZoneBranchFlag>
+													<Orientation>-1</Orientation>
+													<WaterInConnectionOrientation>3</WaterInConnectionOrientation>
+													<WaterOutConnectionOrientation>3</WaterOutConnectionOrientation>
+													<AirInConnectionOrientation>3</AirInConnectionOrientation>
+													<AirOutConnectionOrientation>-1</AirOutConnectionOrientation>
+													<WaterInConnection>0</WaterInConnection>
+													<WaterOutConnection>0</WaterOutConnection>
+													<AirInConnection>0</AirInConnection>
+													<AirOutConnection>0</AirOutConnection>
+													<WaterInConnected>0</WaterInConnected>
+													<WaterOutConnected>0</WaterOutConnected>
+													<AirInConnected>0</AirInConnected>
+													<AirOutConnected>0</AirOutConnected>
+													<FanPlacement>0</FanPlacement>
+													<WaterInConnectionCoordinate>
+															<Point3D>      0.0000000000000000;       0.0000000000000000;       0.0000000000000000</Point3D>
+													</WaterInConnectionCoordinate>
+													<WaterOutConnectionCoordinate>
+															<Point3D>      0.0000000000000000;       0.0000000000000000;       0.0000000000000000</Point3D>
+													</WaterOutConnectionCoordinate>
+													<AirInConnectionCoordinate>
+															<Point3D>      0.0000000000000000;       0.0000000000000000;       0.0000000000000000</Point3D>
+													</AirInConnectionCoordinate>
+													<AirOutConnectionCoordinate>
+															<Point3D>      0.0000000000000000;       0.0000000000000000;       0.0000000000000000</Point3D>
+													</AirOutConnectionCoordinate>
+													<Attributes>
+													</Attributes>
+													<ZoneComponentAttributeList>
+													</ZoneComponentAttributeList>
+										</SupplyDiffuser>
+										<UnitElementList>
+												<HVACComponent type="Supply fan">
+														<ImageRectangle>
+															<ObjectIDs handle="157918" buildingHandle="-1" buildingBlockHandle="-1" zoneHandle="-1" surfaceIndex="-1" openingIndex="-1"></ObjectIDs>
+															<ImageTextureIndex>20</ImageTextureIndex>
+															<MaskTextureIndex>21</MaskTextureIndex>
+															<SelectedImageTextureIndex>22</SelectedImageTextureIndex>
+															<InactiveImageTextureIndex>23</InactiveImageTextureIndex>
+															<Textured>1</Textured>
+															<Masked>1</Masked>
+															<SelectedImage>1</SelectedImage>
+															<InactiveImage>1</InactiveImage>
+															<Color>0</Color>
+															<Active>1</Active>
+															<Vertices>
+																<Point3D>    870.6119869625864567;    -651.7599052614489210;       0.0000000000000000</Point3D>
+																<Point3D>    998.6119869625864567;    -651.7599052614489210;       0.0000000000000000</Point3D>
+																<Point3D>    998.6119869625864567;    -523.7599052614489210;       0.0000000000000000</Point3D>
+																<Point3D>    870.6119869625864567;    -523.7599052614489210;       0.0000000000000000</Point3D>
+															</Vertices>
+															<Range>
+																<Org>
+																	<Point3D>     20.0000000000000000;       4.0000000000000000;       0.0000000000000000</Point3D>
+																</Org>
+																<End>
+																	<Point3D>    114.0000000000000000;      88.0000000000000000;       0.0000000000000000</Point3D>
+																</End>
+															</Range>
+														</ImageRectangle>
+														<ConnectingPlantLoopHandle>-1</ConnectingPlantLoopHandle>
+														<ConnectingAirLoopHandle>-1</ConnectingAirLoopHandle>
+														<LoopType>0</LoopType>
+														<SubLoopType>-1</SubLoopType>
+														<PlantLoopType>-1</PlantLoopType>
+														<AirLoopDuctType>-1</AirLoopDuctType>
+														<ComponentType>4</ComponentType>
+														<Location>-1</Location>
+														<ConnectionOffset> 20.0000</ConnectionOffset>
+														<Editable>1</Editable>
+														<ZoneBranchFlag>1</ZoneBranchFlag>
+														<Orientation>-1</Orientation>
+														<WaterInConnectionOrientation>3</WaterInConnectionOrientation>
+														<WaterOutConnectionOrientation>3</WaterOutConnectionOrientation>
+														<AirInConnectionOrientation>2</AirInConnectionOrientation>
+														<AirOutConnectionOrientation>-1</AirOutConnectionOrientation>
+														<WaterInConnection>0</WaterInConnection>
+														<WaterOutConnection>0</WaterOutConnection>
+														<AirInConnection>0</AirInConnection>
+														<AirOutConnection>0</AirOutConnection>
+														<WaterInConnected>0</WaterInConnected>
+														<WaterOutConnected>0</WaterOutConnected>
+														<AirInConnected>0</AirInConnected>
+														<AirOutConnected>0</AirOutConnected>
+														<FanPlacement>0</FanPlacement>
+														<WaterInConnectionCoordinate>
+																<Point3D>      0.0000000000000000;       0.0000000000000000;       0.0000000000000000</Point3D>
+														</WaterInConnectionCoordinate>
+														<WaterOutConnectionCoordinate>
+																<Point3D>      0.0000000000000000;       0.0000000000000000;       0.0000000000000000</Point3D>
+														</WaterOutConnectionCoordinate>
+														<AirInConnectionCoordinate>
+																<Point3D>     11.0000000000000000;      64.0000000000000000;       0.0000000000000000</Point3D>
+														</AirInConnectionCoordinate>
+														<AirOutConnectionCoordinate>
+																<Point3D>    128.0000000000000000;      64.0000000000000000;       0.0000000000000000</Point3D>
+														</AirOutConnectionCoordinate>
+														<Attributes>
+															<Attribute name="RT2012Data">UNKNOWN</Attribute>
+															<Attribute name="LoadedFromTemplate">1</Attribute>
+															<Attribute name="ComponentType">Fan:ConstantVolume</Attribute>
+															<Attribute name="Type">1-Constant volume</Attribute>
+															<Attribute name="Title">BLOCK1:BOH Parallel PIU Supply Fan</Attribute>
+															<Attribute name="AirSideBranchControlType">Active</Attribute>
+															<Attribute name="AvailabilitySchedule">2</Attribute>
+															<Attribute name="FanEfficiency">.6</Attribute>
+															<Attribute name="PressureRise">445.404093666498</Attribute>
+															<Attribute name="MaximumFlowRate">autosize</Attribute>
+															<Attribute name="MotorEfficiency">.9</Attribute>
+															<Attribute name="MotorInAirStreamFraction">1</Attribute>
+															<Attribute name="AirInletNodeName">BLOCK1:BOH Parallel PIU PIU Secondary From Zone</Attribute>
+															<Attribute name="AirOutletNodeName">BLOCK1:BOH Parallel PIU Supply Fan Outlet</Attribute>
+															<Attribute name="EndUseSubCategory">General</Attribute>
+															<Attribute name="MinimumAirFlowRateForFanPower">0</Attribute>
+															<Attribute name="MinimumFlowRateInputMethodForFanPower">2-Fixed flow rate</Attribute>
+															<Attribute name="MinimumFlowFractionForFanPower">0</Attribute>
+															<Attribute name="FanCoefficient1">.00153028</Attribute>
+															<Attribute name="FanCoefficient2">.00520806</Attribute>
+															<Attribute name="FanCoefficient3">1.1086242</Attribute>
+															<Attribute name="FanCoefficient4">-.11635563</Attribute>
+															<Attribute name="FanCoefficient5">0</Attribute>
+															<Attribute name="FanPowerRatioFunctionOfSpeedRatioCurve">9</Attribute>
+															<Attribute name="FanEfficiencyRatioFunctionOfSpeedRatioCurve">8</Attribute>
+															<Attribute name="FanPartLoadCurveTemplateId">20</Attribute>
+														</Attributes>
+														<ZoneComponentAttributeList>
+															<HVACAttributeList buildingZoneHandle="17114">
+																<Attributes>
+																	<Attribute name="RT2012Data">UNKNOWN</Attribute>
+																	<Attribute name="LoadedFromTemplate">1</Attribute>
+																	<Attribute name="ComponentType">Fan:ConstantVolume</Attribute>
+																	<Attribute name="Type">1-Constant volume</Attribute>
+																	<Attribute name="Title">BLOCK1:SALES Parallel PIU Supply Fan</Attribute>
+																	<Attribute name="AirSideBranchControlType">Active</Attribute>
+																	<Attribute name="AvailabilitySchedule">2</Attribute>
+																	<Attribute name="FanEfficiency">.6</Attribute>
+																	<Attribute name="PressureRise">445.404093666498</Attribute>
+																	<Attribute name="MaximumFlowRate">autosize</Attribute>
+																	<Attribute name="MotorEfficiency">.9</Attribute>
+																	<Attribute name="MotorInAirStreamFraction">1</Attribute>
+																	<Attribute name="AirInletNodeName">BLOCK1:SALES Parallel PIU PIU Secondary From Zone</Attribute>
+																	<Attribute name="AirOutletNodeName">BLOCK1:SALES Parallel PIU Supply Fan Outlet</Attribute>
+																	<Attribute name="EndUseSubCategory">General</Attribute>
+																	<Attribute name="MinimumAirFlowRateForFanPower">0</Attribute>
+																	<Attribute name="MinimumFlowRateInputMethodForFanPower">2-Fixed flow rate</Attribute>
+																	<Attribute name="MinimumFlowFractionForFanPower">0</Attribute>
+																	<Attribute name="FanCoefficient1">.00153028</Attribute>
+																	<Attribute name="FanCoefficient2">.00520806</Attribute>
+																	<Attribute name="FanCoefficient3">1.1086242</Attribute>
+																	<Attribute name="FanCoefficient4">-.11635563</Attribute>
+																	<Attribute name="FanCoefficient5">0</Attribute>
+																	<Attribute name="FanPowerRatioFunctionOfSpeedRatioCurve">9</Attribute>
+																	<Attribute name="FanEfficiencyRatioFunctionOfSpeedRatioCurve">8</Attribute>
+																	<Attribute name="FanPartLoadCurveTemplateId">20</Attribute>
+																</Attributes>
+															</HVACAttributeList>
+															<HVACAttributeList buildingZoneHandle="16445">
+																<Attributes>
+																	<Attribute name="RT2012Data">UNKNOWN</Attribute>
+																	<Attribute name="LoadedFromTemplate">1</Attribute>
+																	<Attribute name="ComponentType">Fan:ConstantVolume</Attribute>
+																	<Attribute name="Type">1-Constant volume</Attribute>
+																	<Attribute name="Title">BLOCK1:BOH Parallel PIU Supply Fan</Attribute>
+																	<Attribute name="AirSideBranchControlType">Active</Attribute>
+																	<Attribute name="AvailabilitySchedule">2</Attribute>
+																	<Attribute name="FanEfficiency">.6</Attribute>
+																	<Attribute name="PressureRise">445.404093666498</Attribute>
+																	<Attribute name="MaximumFlowRate">autosize</Attribute>
+																	<Attribute name="MotorEfficiency">.9</Attribute>
+																	<Attribute name="MotorInAirStreamFraction">1</Attribute>
+																	<Attribute name="AirInletNodeName">BLOCK1:BOH Parallel PIU PIU Secondary From Zone</Attribute>
+																	<Attribute name="AirOutletNodeName">BLOCK1:BOH Parallel PIU Supply Fan Outlet</Attribute>
+																	<Attribute name="EndUseSubCategory">General</Attribute>
+																	<Attribute name="MinimumAirFlowRateForFanPower">0</Attribute>
+																	<Attribute name="MinimumFlowRateInputMethodForFanPower">2-Fixed flow rate</Attribute>
+																	<Attribute name="MinimumFlowFractionForFanPower">0</Attribute>
+																	<Attribute name="FanCoefficient1">.00153028</Attribute>
+																	<Attribute name="FanCoefficient2">.00520806</Attribute>
+																	<Attribute name="FanCoefficient3">1.1086242</Attribute>
+																	<Attribute name="FanCoefficient4">-.11635563</Attribute>
+																	<Attribute name="FanCoefficient5">0</Attribute>
+																	<Attribute name="FanPowerRatioFunctionOfSpeedRatioCurve">9</Attribute>
+																	<Attribute name="FanEfficiencyRatioFunctionOfSpeedRatioCurve">8</Attribute>
+																	<Attribute name="FanPartLoadCurveTemplateId">20</Attribute>
+																</Attributes>
+															</HVACAttributeList>
+														</ZoneComponentAttributeList>
+												</HVACComponent>
+												<HVACComponent type="Zone ADU PIU intake louvre">
+														<ImageRectangle>
+															<ObjectIDs handle="157919" buildingHandle="-1" buildingBlockHandle="-1" zoneHandle="-1" surfaceIndex="-1" openingIndex="-1"></ObjectIDs>
+															<ImageTextureIndex>85</ImageTextureIndex>
+															<MaskTextureIndex>86</MaskTextureIndex>
+															<SelectedImageTextureIndex>87</SelectedImageTextureIndex>
+															<InactiveImageTextureIndex>88</InactiveImageTextureIndex>
+															<Textured>1</Textured>
+															<Masked>1</Masked>
+															<SelectedImage>1</SelectedImage>
+															<InactiveImage>1</InactiveImage>
+															<Color>0</Color>
+															<Active>1</Active>
+															<Vertices>
+																<Point3D>    902.6119869625864567;    -651.7599052614489210;       0.0000000000000000</Point3D>
+																<Point3D>    966.6119869625864567;    -651.7599052614489210;       0.0000000000000000</Point3D>
+																<Point3D>    966.6119869625864567;    -523.7599052614489210;       0.0000000000000000</Point3D>
+																<Point3D>    902.6119869625864567;    -523.7599052614489210;       0.0000000000000000</Point3D>
+															</Vertices>
+															<Range>
+																<Org>
+																	<Point3D>      0.0000000000000000;      92.0000000000000000;       0.0000000000000000</Point3D>
+																</Org>
+																<End>
+																	<Point3D>     63.0000000000000000;     127.0000000000000000;       0.0000000000000000</Point3D>
+																</End>
+															</Range>
+														</ImageRectangle>
+														<ConnectingPlantLoopHandle>-1</ConnectingPlantLoopHandle>
+														<ConnectingAirLoopHandle>157922</ConnectingAirLoopHandle>
+														<LoopType>0</LoopType>
+														<SubLoopType>-1</SubLoopType>
+														<PlantLoopType>-1</PlantLoopType>
+														<AirLoopDuctType>-1</AirLoopDuctType>
+														<ComponentType>18</ComponentType>
+														<Location>-1</Location>
+														<ConnectionOffset> 40.0000</ConnectionOffset>
+														<Editable>0</Editable>
+														<ZoneBranchFlag>1</ZoneBranchFlag>
+														<Orientation>-1</Orientation>
+														<WaterInConnectionOrientation>3</WaterInConnectionOrientation>
+														<WaterOutConnectionOrientation>3</WaterOutConnectionOrientation>
+														<AirInConnectionOrientation>0</AirInConnectionOrientation>
+														<AirOutConnectionOrientation>157922</AirOutConnectionOrientation>
+														<WaterInConnection>0</WaterInConnection>
+														<WaterOutConnection>0</WaterOutConnection>
+														<AirInConnection>1</AirInConnection>
+														<AirOutConnection>0</AirOutConnection>
+														<WaterInConnected>0</WaterInConnected>
+														<WaterOutConnected>0</WaterOutConnected>
+														<AirInConnected>1</AirInConnected>
+														<AirOutConnected>0</AirOutConnected>
+														<FanPlacement>0</FanPlacement>
+														<WaterInConnectionCoordinate>
+																<Point3D>      0.0000000000000000;       0.0000000000000000;       0.0000000000000000</Point3D>
+														</WaterInConnectionCoordinate>
+														<WaterOutConnectionCoordinate>
+																<Point3D>      0.0000000000000000;       0.0000000000000000;       0.0000000000000000</Point3D>
+														</WaterOutConnectionCoordinate>
+														<AirInConnectionCoordinate>
+																<Point3D>     31.0000000000000000;     -34.0000000000000000;       0.0000000000000000</Point3D>
+														</AirInConnectionCoordinate>
+														<AirOutConnectionCoordinate>
+																<Point3D>      0.0000000000000000;       0.0000000000000000;       0.0000000000000000</Point3D>
+														</AirOutConnectionCoordinate>
+														<Attributes>
+															<Attribute name="RT2012Data">UNKNOWN</Attribute>
+															<Attribute name="LoadedFromTemplate">1</Attribute>
+															<Attribute name="AvailabilitySchedule">2</Attribute>
+														</Attributes>
+														<ZoneComponentAttributeList>
+															<HVACAttributeList buildingZoneHandle="17114">
+																<Attributes>
+																	<Attribute name="RT2012Data">UNKNOWN</Attribute>
+																	<Attribute name="LoadedFromTemplate">1</Attribute>
+																	<Attribute name="AvailabilitySchedule">2</Attribute>
+																</Attributes>
+															</HVACAttributeList>
+															<HVACAttributeList buildingZoneHandle="16445">
+																<Attributes>
+																	<Attribute name="RT2012Data">UNKNOWN</Attribute>
+																	<Attribute name="LoadedFromTemplate">1</Attribute>
+																	<Attribute name="AvailabilitySchedule">2</Attribute>
+																</Attributes>
+															</HVACAttributeList>
+														</ZoneComponentAttributeList>
+												</HVACComponent>
+												<HVACComponent type="Generic heating coil">
+														<ImageRectangle>
+															<ObjectIDs handle="157920" buildingHandle="-1" buildingBlockHandle="-1" zoneHandle="-1" surfaceIndex="-1" openingIndex="-1"></ObjectIDs>
+															<ImageTextureIndex>16</ImageTextureIndex>
+															<MaskTextureIndex>17</MaskTextureIndex>
+															<SelectedImageTextureIndex>18</SelectedImageTextureIndex>
+															<InactiveImageTextureIndex>19</InactiveImageTextureIndex>
+															<Textured>1</Textured>
+															<Masked>1</Masked>
+															<SelectedImage>1</SelectedImage>
+															<InactiveImage>1</InactiveImage>
+															<Color>0</Color>
+															<Active>1</Active>
+															<Vertices>
+																<Point3D>    902.6119869625864567;    -651.7599052614489210;       0.0000000000000000</Point3D>
+																<Point3D>    966.6119869625864567;    -651.7599052614489210;       0.0000000000000000</Point3D>
+																<Point3D>    966.6119869625864567;    -523.7599052614489210;       0.0000000000000000</Point3D>
+																<Point3D>    902.6119869625864567;    -523.7599052614489210;       0.0000000000000000</Point3D>
+															</Vertices>
+															<Range>
+																<Org>
+																	<Point3D>     13.0000000000000000;       6.0000000000000000;       0.0000000000000000</Point3D>
+																</Org>
+																<End>
+																	<Point3D>     48.0000000000000000;     123.0000000000000000;       0.0000000000000000</Point3D>
+																</End>
+															</Range>
+														</ImageRectangle>
+														<ConnectingPlantLoopHandle>-1</ConnectingPlantLoopHandle>
+														<ConnectingAirLoopHandle>-1</ConnectingAirLoopHandle>
+														<LoopType>1</LoopType>
+														<SubLoopType>-1</SubLoopType>
+														<PlantLoopType>0</PlantLoopType>
+														<AirLoopDuctType>0</AirLoopDuctType>
+														<ComponentType>3</ComponentType>
+														<Location>-1</Location>
+														<ConnectionOffset> 20.0000</ConnectionOffset>
+														<Editable>1</Editable>
+														<ZoneBranchFlag>1</ZoneBranchFlag>
+														<Orientation>-1</Orientation>
+														<WaterInConnectionOrientation>0</WaterInConnectionOrientation>
+														<WaterOutConnectionOrientation>0</WaterOutConnectionOrientation>
+														<AirInConnectionOrientation>2</AirInConnectionOrientation>
+														<AirOutConnectionOrientation>-1</AirOutConnectionOrientation>
+														<WaterInConnection>0</WaterInConnection>
+														<WaterOutConnection>0</WaterOutConnection>
+														<AirInConnection>0</AirInConnection>
+														<AirOutConnection>0</AirOutConnection>
+														<WaterInConnected>0</WaterInConnected>
+														<WaterOutConnected>0</WaterOutConnected>
+														<AirInConnected>0</AirInConnected>
+														<AirOutConnected>0</AirOutConnected>
+														<FanPlacement>0</FanPlacement>
+														<WaterInConnectionCoordinate>
+																<Point3D>     42.0000000000000000;     -14.0000000000000000;       0.0000000000000000</Point3D>
+														</WaterInConnectionCoordinate>
+														<WaterOutConnectionCoordinate>
+																<Point3D>     19.0000000000000000;     -14.0000000000000000;       0.0000000000000000</Point3D>
+														</WaterOutConnectionCoordinate>
+														<AirInConnectionCoordinate>
+																<Point3D>     -6.0000000000000000;      64.0000000000000000;       0.0000000000000000</Point3D>
+														</AirInConnectionCoordinate>
+														<AirOutConnectionCoordinate>
+																<Point3D>     67.0000000000000000;      64.0000000000000000;       0.0000000000000000</Point3D>
+														</AirOutConnectionCoordinate>
+														<Attributes>
+															<Attribute name="RT2012Data">UNKNOWN</Attribute>
+															<Attribute name="LoadedFromTemplate">1</Attribute>
+															<Attribute name="ComponentType">Coil:Heating:Electric</Attribute>
+															<Attribute name="Type">2-Electric</Attribute>
+															<Attribute name="Title">BLOCK1:BOH Parallel PIU Heating Coil</Attribute>
+															<Attribute name="ProcessedFlag">FALSE</Attribute>
+															<Attribute name="WaterSideBranchControlType">Active</Attribute>
+															<Attribute name="AirSideBranchControlType">Passive</Attribute>
+															<Attribute name="AvailabilitySchedule">2</Attribute>
+															<Attribute name="AirInletNodeName">BLOCK1:BOH Parallel PIU PIU Mixer Outlet</Attribute>
+															<Attribute name="AirOutletNodeName">BLOCK1:BOH Parallel PIU Supply Outlet</Attribute>
+															<Attribute name="WaterInletNodeName">BLOCK1:BOH Parallel PIU Heating Coil Water Inlet Node</Attribute>
+															<Attribute name="WaterOutletNodeName">BLOCK1:BOH Parallel PIU Heating Coil Water Outlet Node</Attribute>
+															<Attribute name="UFactorTimesArea">Autosize</Attribute>
+															<Attribute name="MaxWaterFlowRate">Autosize</Attribute>
+															<Attribute name="InputMethod">2-UA and Design water flow rate</Attribute>
+															<Attribute name="RatedCapacity">Autosize</Attribute>
+															<Attribute name="RatedInletWaterTemperature">80</Attribute>
+															<Attribute name="RatedInletAirTemperature">16</Attribute>
+															<Attribute name="RatedOutletWaterTemperature">70</Attribute>
+															<Attribute name="RatedOutletAirTemperature">35</Attribute>
+															<Attribute name="RatedRatioForAirAndWaterConvection">.5</Attribute>
+															<Attribute name="Efficiency">1</Attribute>
+															<Attribute name="NominalCapacity">Autosize</Attribute>
+															<Attribute name="TemperatureSetpointNodeName"></Attribute>
+															<Attribute name="GasBurnerEfficiency">.8</Attribute>
+															<Attribute name="ParasiticElectricLoad">0</Attribute>
+															<Attribute name="PartLoadFractionCorrelation">0</Attribute>
+															<Attribute name="PartLoadFractionCorrelationCurve">19</Attribute>
+															<Attribute name="ParasiticGasLoad">0</Attribute>
+															<Attribute name="ControllerType">Controller:WaterCoil</Attribute>
+															<Attribute name="ControllerName">BLOCK1:BOH Parallel PIU Heating Coil Controller</Attribute>
+															<Attribute name="ControlVariable">1-Temperature</Attribute>
+															<Attribute name="ControlAction">1-Normal</Attribute>
+															<Attribute name="ActuatorVariable">1-Flow</Attribute>
+															<Attribute name="ControllerConvergenceTolerance">Autosize</Attribute>
+															<Attribute name="MaximumActuatedFlow">Autosize</Attribute>
+															<Attribute name="MinimumActuatedFlow">0</Attribute>
+															<Attribute name="SensorNodeName">UNKNOWN</Attribute>
+															<Attribute name="FuelType">2-Electricity</Attribute>
+															<Attribute name="FuelPartLoadFractionCorrelationCurve">19</Attribute>
+															<Attribute name="RatedTotalHeatingCapacity">autosize</Attribute>
+															<Attribute name="RatedCOP">3.0</Attribute>
+															<Attribute name="RatedAirFlow">autosize</Attribute>
+															<Attribute name="TotalHeatingCapacityFunctionOfTemperatureCurve">14</Attribute>
+															<Attribute name="TotalHeatingCapacityFunctionOfFlowFractionCurve">15</Attribute>
+															<Attribute name="EnergyInputRatioFunctionOfTemperatureCurve">16</Attribute>
+															<Attribute name="EnergyInputRatioFunctionOfFlowFractionCurve">17</Attribute>
+															<Attribute name="DefrostEnergyInputRatioFunctionOfTemperatureCurve">1094</Attribute>
+															<Attribute name="MinimumOutdoorDryBulbTemperatureForCompressorOperation">-8.0</Attribute>
+															<Attribute name="MaximumOutdoorDryBulbTemperatureForDefrostOperation">5.0</Attribute>
+															<Attribute name="CrankcaseHeaterCapacity">0.0</Attribute>
+															<Attribute name="MaximumOutdoorDryBulbTemperatureForCrankcaseHeaterOperation">10.0</Attribute>
+															<Attribute name="DefrostStrategy">1-Resistive</Attribute>
+															<Attribute name="DefrostControl">1-Timed</Attribute>
+															<Attribute name="DefrostTimePeriodFraction">0.058333</Attribute>
+															<Attribute name="ResistiveDefrostHeaterCapacity">autosize</Attribute>
+															<Attribute name="RatedEvaporatorFanPowerPerVolumeFlowRate">773.3</Attribute>
+															<Attribute name="OutdoorDryBulbTemperatureToTurnOnCompressor">5.0</Attribute>
+															<Attribute name="RegionNumberForCalculatingHSPF">4</Attribute>
+															<Attribute name="RatedAirFlowRate">autosize</Attribute>
+															<Attribute name="RatedWaterFlowRate">autosize</Attribute>
+															<Attribute name="EquationFitGrossRatedHeatingCapacity">autosize</Attribute>
+															<Attribute name="RatedHeatingCoefficientOfPerformance">3.167053691</Attribute>
+															<Attribute name="HeatingCapacityCoefficient1">-5.50102734</Attribute>
+															<Attribute name="HeatingCapacityCoefficient2">-0.96688754</Attribute>
+															<Attribute name="HeatingCapacityCoefficient3">7.70755007</Attribute>
+															<Attribute name="HeatingCapacityCoefficient4">0.031928881</Attribute>
+															<Attribute name="HeatingCapacityCoefficient5">0.028112522</Attribute>
+															<Attribute name="HeatingPowerConsumptionCoefficient1">-7.47517858</Attribute>
+															<Attribute name="HeatingPowerConsumptionCoefficient2">6.40876653</Attribute>
+															<Attribute name="HeatingPowerConsumptionCoefficient3">1.99711665</Attribute>
+															<Attribute name="HeatingPowerConsumptionCoefficient4">-0.050682973</Attribute>
+															<Attribute name="HeatingPowerConsumptionCoefficient5">0.011385145</Attribute>
+															<Attribute name="CompressorType">1-Scroll</Attribute>
+															<Attribute name="RefrigerantType">1-R22</Attribute>
+															<Attribute name="DesignSourceSideFlowRate">0.0015</Attribute>
+															<Attribute name="ParameterEstimationGrossRatedHeatingCapacity">38000.00</Attribute>
+															<Attribute name="HighPressureCutOff">3000000.00</Attribute>
+															<Attribute name="LowPressureCutOff">0.00</Attribute>
+															<Attribute name="LoadSideTotalHeatTransferCoefficient">5795.05</Attribute>
+															<Attribute name="SuperheatTemperatureAtTheEvaporatorOutlet">1.57066</Attribute>
+															<Attribute name="CompressorPowerLoss">3913.38</Attribute>
+															<Attribute name="CompressorEfficiency">1.26356</Attribute>
+															<Attribute name="CompressorPistonDisplacement">0.1</Attribute>
+															<Attribute name="CompressorSuctionDischargePressureDrop">100.0</Attribute>
+															<Attribute name="CompressorClearanceFactor">0.1</Attribute>
+															<Attribute name="RefrigerantVolumeFlowRate">0.00699573</Attribute>
+															<Attribute name="VolumeRatio">4.96167</Attribute>
+															<Attribute name="LeakRateCoefficient">0.0000020775</Attribute>
+															<Attribute name="SourceSideHeatTransferCoefficient">4003.22</Attribute>
+															<Attribute name="SourceSideHeatTransferResistance1">0.01</Attribute>
+															<Attribute name="SourceSideHeatTransferResistance2">0.00111</Attribute>
+															<Attribute name="LoopFluidType">1-Water</Attribute>
+														</Attributes>
+														<ZoneComponentAttributeList>
+															<HVACAttributeList buildingZoneHandle="17114">
+																<Attributes>
+																	<Attribute name="RT2012Data">UNKNOWN</Attribute>
+																	<Attribute name="LoadedFromTemplate">1</Attribute>
+																	<Attribute name="ComponentType">Coil:Heating:Electric</Attribute>
+																	<Attribute name="Type">2-Electric</Attribute>
+																	<Attribute name="Title">BLOCK1:SALES Parallel PIU Heating Coil</Attribute>
+																	<Attribute name="ProcessedFlag">FALSE</Attribute>
+																	<Attribute name="WaterSideBranchControlType">Active</Attribute>
+																	<Attribute name="AirSideBranchControlType">Passive</Attribute>
+																	<Attribute name="AvailabilitySchedule">2</Attribute>
+																	<Attribute name="AirInletNodeName">BLOCK1:SALES Parallel PIU PIU Mixer Outlet</Attribute>
+																	<Attribute name="AirOutletNodeName">BLOCK1:SALES Parallel PIU Supply Outlet</Attribute>
+																	<Attribute name="WaterInletNodeName">BLOCK1:SALES Parallel PIU Heating Coil Water Inlet Node</Attribute>
+																	<Attribute name="WaterOutletNodeName">BLOCK1:SALES Parallel PIU Heating Coil Water Outlet Node</Attribute>
+																	<Attribute name="UFactorTimesArea">Autosize</Attribute>
+																	<Attribute name="MaxWaterFlowRate">Autosize</Attribute>
+																	<Attribute name="InputMethod">2-UA and Design water flow rate</Attribute>
+																	<Attribute name="RatedCapacity">Autosize</Attribute>
+																	<Attribute name="RatedInletWaterTemperature">80</Attribute>
+																	<Attribute name="RatedInletAirTemperature">16</Attribute>
+																	<Attribute name="RatedOutletWaterTemperature">70</Attribute>
+																	<Attribute name="RatedOutletAirTemperature">35</Attribute>
+																	<Attribute name="RatedRatioForAirAndWaterConvection">.5</Attribute>
+																	<Attribute name="Efficiency">1</Attribute>
+																	<Attribute name="NominalCapacity">Autosize</Attribute>
+																	<Attribute name="TemperatureSetpointNodeName"></Attribute>
+																	<Attribute name="GasBurnerEfficiency">.8</Attribute>
+																	<Attribute name="ParasiticElectricLoad">0</Attribute>
+																	<Attribute name="PartLoadFractionCorrelation">0</Attribute>
+																	<Attribute name="PartLoadFractionCorrelationCurve">19</Attribute>
+																	<Attribute name="ParasiticGasLoad">0</Attribute>
+																	<Attribute name="ControllerType">Controller:WaterCoil</Attribute>
+																	<Attribute name="ControllerName">BLOCK1:SALES Parallel PIU Heating Coil Controller</Attribute>
+																	<Attribute name="ControlVariable">1-Temperature</Attribute>
+																	<Attribute name="ControlAction">1-Normal</Attribute>
+																	<Attribute name="ActuatorVariable">1-Flow</Attribute>
+																	<Attribute name="ControllerConvergenceTolerance">Autosize</Attribute>
+																	<Attribute name="MaximumActuatedFlow">Autosize</Attribute>
+																	<Attribute name="MinimumActuatedFlow">0</Attribute>
+																	<Attribute name="SensorNodeName">UNKNOWN</Attribute>
+																	<Attribute name="FuelType">2-Electricity</Attribute>
+																	<Attribute name="FuelPartLoadFractionCorrelationCurve">19</Attribute>
+																	<Attribute name="RatedTotalHeatingCapacity">autosize</Attribute>
+																	<Attribute name="RatedCOP">3.0</Attribute>
+																	<Attribute name="RatedAirFlow">autosize</Attribute>
+																	<Attribute name="TotalHeatingCapacityFunctionOfTemperatureCurve">14</Attribute>
+																	<Attribute name="TotalHeatingCapacityFunctionOfFlowFractionCurve">15</Attribute>
+																	<Attribute name="EnergyInputRatioFunctionOfTemperatureCurve">16</Attribute>
+																	<Attribute name="EnergyInputRatioFunctionOfFlowFractionCurve">17</Attribute>
+																	<Attribute name="DefrostEnergyInputRatioFunctionOfTemperatureCurve">1094</Attribute>
+																	<Attribute name="MinimumOutdoorDryBulbTemperatureForCompressorOperation">-8.0</Attribute>
+																	<Attribute name="MaximumOutdoorDryBulbTemperatureForDefrostOperation">5.0</Attribute>
+																	<Attribute name="CrankcaseHeaterCapacity">0.0</Attribute>
+																	<Attribute name="MaximumOutdoorDryBulbTemperatureForCrankcaseHeaterOperation">10.0</Attribute>
+																	<Attribute name="DefrostStrategy">1-Resistive</Attribute>
+																	<Attribute name="DefrostControl">1-Timed</Attribute>
+																	<Attribute name="DefrostTimePeriodFraction">0.058333</Attribute>
+																	<Attribute name="ResistiveDefrostHeaterCapacity">autosize</Attribute>
+																	<Attribute name="RatedEvaporatorFanPowerPerVolumeFlowRate">773.3</Attribute>
+																	<Attribute name="OutdoorDryBulbTemperatureToTurnOnCompressor">5.0</Attribute>
+																	<Attribute name="RegionNumberForCalculatingHSPF">4</Attribute>
+																	<Attribute name="RatedAirFlowRate">autosize</Attribute>
+																	<Attribute name="RatedWaterFlowRate">autosize</Attribute>
+																	<Attribute name="EquationFitGrossRatedHeatingCapacity">autosize</Attribute>
+																	<Attribute name="RatedHeatingCoefficientOfPerformance">3.167053691</Attribute>
+																	<Attribute name="HeatingCapacityCoefficient1">-5.50102734</Attribute>
+																	<Attribute name="HeatingCapacityCoefficient2">-0.96688754</Attribute>
+																	<Attribute name="HeatingCapacityCoefficient3">7.70755007</Attribute>
+																	<Attribute name="HeatingCapacityCoefficient4">0.031928881</Attribute>
+																	<Attribute name="HeatingCapacityCoefficient5">0.028112522</Attribute>
+																	<Attribute name="HeatingPowerConsumptionCoefficient1">-7.47517858</Attribute>
+																	<Attribute name="HeatingPowerConsumptionCoefficient2">6.40876653</Attribute>
+																	<Attribute name="HeatingPowerConsumptionCoefficient3">1.99711665</Attribute>
+																	<Attribute name="HeatingPowerConsumptionCoefficient4">-0.050682973</Attribute>
+																	<Attribute name="HeatingPowerConsumptionCoefficient5">0.011385145</Attribute>
+																	<Attribute name="CompressorType">1-Scroll</Attribute>
+																	<Attribute name="RefrigerantType">1-R22</Attribute>
+																	<Attribute name="DesignSourceSideFlowRate">0.0015</Attribute>
+																	<Attribute name="ParameterEstimationGrossRatedHeatingCapacity">38000.00</Attribute>
+																	<Attribute name="HighPressureCutOff">3000000.00</Attribute>
+																	<Attribute name="LowPressureCutOff">0.00</Attribute>
+																	<Attribute name="LoadSideTotalHeatTransferCoefficient">5795.05</Attribute>
+																	<Attribute name="SuperheatTemperatureAtTheEvaporatorOutlet">1.57066</Attribute>
+																	<Attribute name="CompressorPowerLoss">3913.38</Attribute>
+																	<Attribute name="CompressorEfficiency">1.26356</Attribute>
+																	<Attribute name="CompressorPistonDisplacement">0.1</Attribute>
+																	<Attribute name="CompressorSuctionDischargePressureDrop">100.0</Attribute>
+																	<Attribute name="CompressorClearanceFactor">0.1</Attribute>
+																	<Attribute name="RefrigerantVolumeFlowRate">0.00699573</Attribute>
+																	<Attribute name="VolumeRatio">4.96167</Attribute>
+																	<Attribute name="LeakRateCoefficient">0.0000020775</Attribute>
+																	<Attribute name="SourceSideHeatTransferCoefficient">4003.22</Attribute>
+																	<Attribute name="SourceSideHeatTransferResistance1">0.01</Attribute>
+																	<Attribute name="SourceSideHeatTransferResistance2">0.00111</Attribute>
+																	<Attribute name="LoopFluidType">1-Water</Attribute>
+																</Attributes>
+															</HVACAttributeList>
+															<HVACAttributeList buildingZoneHandle="16445">
+																<Attributes>
+																	<Attribute name="RT2012Data">UNKNOWN</Attribute>
+																	<Attribute name="LoadedFromTemplate">1</Attribute>
+																	<Attribute name="ComponentType">Coil:Heating:Electric</Attribute>
+																	<Attribute name="Type">2-Electric</Attribute>
+																	<Attribute name="Title">BLOCK1:BOH Parallel PIU Heating Coil</Attribute>
+																	<Attribute name="ProcessedFlag">FALSE</Attribute>
+																	<Attribute name="WaterSideBranchControlType">Active</Attribute>
+																	<Attribute name="AirSideBranchControlType">Passive</Attribute>
+																	<Attribute name="AvailabilitySchedule">2</Attribute>
+																	<Attribute name="AirInletNodeName">BLOCK1:BOH Parallel PIU PIU Mixer Outlet</Attribute>
+																	<Attribute name="AirOutletNodeName">BLOCK1:BOH Parallel PIU Supply Outlet</Attribute>
+																	<Attribute name="WaterInletNodeName">BLOCK1:BOH Parallel PIU Heating Coil Water Inlet Node</Attribute>
+																	<Attribute name="WaterOutletNodeName">BLOCK1:BOH Parallel PIU Heating Coil Water Outlet Node</Attribute>
+																	<Attribute name="UFactorTimesArea">Autosize</Attribute>
+																	<Attribute name="MaxWaterFlowRate">Autosize</Attribute>
+																	<Attribute name="InputMethod">2-UA and Design water flow rate</Attribute>
+																	<Attribute name="RatedCapacity">Autosize</Attribute>
+																	<Attribute name="RatedInletWaterTemperature">80</Attribute>
+																	<Attribute name="RatedInletAirTemperature">16</Attribute>
+																	<Attribute name="RatedOutletWaterTemperature">70</Attribute>
+																	<Attribute name="RatedOutletAirTemperature">35</Attribute>
+																	<Attribute name="RatedRatioForAirAndWaterConvection">.5</Attribute>
+																	<Attribute name="Efficiency">1</Attribute>
+																	<Attribute name="NominalCapacity">Autosize</Attribute>
+																	<Attribute name="TemperatureSetpointNodeName"></Attribute>
+																	<Attribute name="GasBurnerEfficiency">.8</Attribute>
+																	<Attribute name="ParasiticElectricLoad">0</Attribute>
+																	<Attribute name="PartLoadFractionCorrelation">0</Attribute>
+																	<Attribute name="PartLoadFractionCorrelationCurve">19</Attribute>
+																	<Attribute name="ParasiticGasLoad">0</Attribute>
+																	<Attribute name="ControllerType">Controller:WaterCoil</Attribute>
+																	<Attribute name="ControllerName">BLOCK1:BOH Parallel PIU Heating Coil Controller</Attribute>
+																	<Attribute name="ControlVariable">1-Temperature</Attribute>
+																	<Attribute name="ControlAction">1-Normal</Attribute>
+																	<Attribute name="ActuatorVariable">1-Flow</Attribute>
+																	<Attribute name="ControllerConvergenceTolerance">Autosize</Attribute>
+																	<Attribute name="MaximumActuatedFlow">Autosize</Attribute>
+																	<Attribute name="MinimumActuatedFlow">0</Attribute>
+																	<Attribute name="SensorNodeName">UNKNOWN</Attribute>
+																	<Attribute name="FuelType">2-Electricity</Attribute>
+																	<Attribute name="FuelPartLoadFractionCorrelationCurve">19</Attribute>
+																	<Attribute name="RatedTotalHeatingCapacity">autosize</Attribute>
+																	<Attribute name="RatedCOP">3.0</Attribute>
+																	<Attribute name="RatedAirFlow">autosize</Attribute>
+																	<Attribute name="TotalHeatingCapacityFunctionOfTemperatureCurve">14</Attribute>
+																	<Attribute name="TotalHeatingCapacityFunctionOfFlowFractionCurve">15</Attribute>
+																	<Attribute name="EnergyInputRatioFunctionOfTemperatureCurve">16</Attribute>
+																	<Attribute name="EnergyInputRatioFunctionOfFlowFractionCurve">17</Attribute>
+																	<Attribute name="DefrostEnergyInputRatioFunctionOfTemperatureCurve">1094</Attribute>
+																	<Attribute name="MinimumOutdoorDryBulbTemperatureForCompressorOperation">-8.0</Attribute>
+																	<Attribute name="MaximumOutdoorDryBulbTemperatureForDefrostOperation">5.0</Attribute>
+																	<Attribute name="CrankcaseHeaterCapacity">0.0</Attribute>
+																	<Attribute name="MaximumOutdoorDryBulbTemperatureForCrankcaseHeaterOperation">10.0</Attribute>
+																	<Attribute name="DefrostStrategy">1-Resistive</Attribute>
+																	<Attribute name="DefrostControl">1-Timed</Attribute>
+																	<Attribute name="DefrostTimePeriodFraction">0.058333</Attribute>
+																	<Attribute name="ResistiveDefrostHeaterCapacity">autosize</Attribute>
+																	<Attribute name="RatedEvaporatorFanPowerPerVolumeFlowRate">773.3</Attribute>
+																	<Attribute name="OutdoorDryBulbTemperatureToTurnOnCompressor">5.0</Attribute>
+																	<Attribute name="RegionNumberForCalculatingHSPF">4</Attribute>
+																	<Attribute name="RatedAirFlowRate">autosize</Attribute>
+																	<Attribute name="RatedWaterFlowRate">autosize</Attribute>
+																	<Attribute name="EquationFitGrossRatedHeatingCapacity">autosize</Attribute>
+																	<Attribute name="RatedHeatingCoefficientOfPerformance">3.167053691</Attribute>
+																	<Attribute name="HeatingCapacityCoefficient1">-5.50102734</Attribute>
+																	<Attribute name="HeatingCapacityCoefficient2">-0.96688754</Attribute>
+																	<Attribute name="HeatingCapacityCoefficient3">7.70755007</Attribute>
+																	<Attribute name="HeatingCapacityCoefficient4">0.031928881</Attribute>
+																	<Attribute name="HeatingCapacityCoefficient5">0.028112522</Attribute>
+																	<Attribute name="HeatingPowerConsumptionCoefficient1">-7.47517858</Attribute>
+																	<Attribute name="HeatingPowerConsumptionCoefficient2">6.40876653</Attribute>
+																	<Attribute name="HeatingPowerConsumptionCoefficient3">1.99711665</Attribute>
+																	<Attribute name="HeatingPowerConsumptionCoefficient4">-0.050682973</Attribute>
+																	<Attribute name="HeatingPowerConsumptionCoefficient5">0.011385145</Attribute>
+																	<Attribute name="CompressorType">1-Scroll</Attribute>
+																	<Attribute name="RefrigerantType">1-R22</Attribute>
+																	<Attribute name="DesignSourceSideFlowRate">0.0015</Attribute>
+																	<Attribute name="ParameterEstimationGrossRatedHeatingCapacity">38000.00</Attribute>
+																	<Attribute name="HighPressureCutOff">3000000.00</Attribute>
+																	<Attribute name="LowPressureCutOff">0.00</Attribute>
+																	<Attribute name="LoadSideTotalHeatTransferCoefficient">5795.05</Attribute>
+																	<Attribute name="SuperheatTemperatureAtTheEvaporatorOutlet">1.57066</Attribute>
+																	<Attribute name="CompressorPowerLoss">3913.38</Attribute>
+																	<Attribute name="CompressorEfficiency">1.26356</Attribute>
+																	<Attribute name="CompressorPistonDisplacement">0.1</Attribute>
+																	<Attribute name="CompressorSuctionDischargePressureDrop">100.0</Attribute>
+																	<Attribute name="CompressorClearanceFactor">0.1</Attribute>
+																	<Attribute name="RefrigerantVolumeFlowRate">0.00699573</Attribute>
+																	<Attribute name="VolumeRatio">4.96167</Attribute>
+																	<Attribute name="LeakRateCoefficient">0.0000020775</Attribute>
+																	<Attribute name="SourceSideHeatTransferCoefficient">4003.22</Attribute>
+																	<Attribute name="SourceSideHeatTransferResistance1">0.01</Attribute>
+																	<Attribute name="SourceSideHeatTransferResistance2">0.00111</Attribute>
+																	<Attribute name="LoopFluidType">1-Water</Attribute>
+																</Attributes>
+															</HVACAttributeList>
+														</ZoneComponentAttributeList>
+												</HVACComponent>
+										</UnitElementList>
+									<ExtractGrille>
+												<ImageRectangle>
+													<ObjectIDs handle="-1" buildingHandle="-1" buildingBlockHandle="-1" zoneHandle="-1" surfaceIndex="-1" openingIndex="-1"></ObjectIDs>
+													<ImageTextureIndex>81</ImageTextureIndex>
+													<MaskTextureIndex>82</MaskTextureIndex>
+													<SelectedImageTextureIndex>83</SelectedImageTextureIndex>
+													<InactiveImageTextureIndex>84</InactiveImageTextureIndex>
+													<Textured>1</Textured>
+													<Masked>1</Masked>
+													<SelectedImage>1</SelectedImage>
+													<InactiveImage>1</InactiveImage>
+													<Color>0</Color>
+													<Active>1</Active>
+													<Vertices>
+														<Point3D>    870.6119869625864567;    -651.7599052614489210;       0.0000000000000000</Point3D>
+														<Point3D>    998.6119869625864567;    -651.7599052614489210;       0.0000000000000000</Point3D>
+														<Point3D>    998.6119869625864567;    -523.7599052614489210;       0.0000000000000000</Point3D>
+														<Point3D>    870.6119869625864567;    -523.7599052614489210;       0.0000000000000000</Point3D>
+													</Vertices>
+													<Range>
+														<Org>
+															<Point3D>      6.0000000000000000;      52.0000000000000000;       0.0000000000000000</Point3D>
+														</Org>
+														<End>
+															<Point3D>     57.0000000000000000;      77.0000000000000000;       0.0000000000000000</Point3D>
+														</End>
+													</Range>
+												</ImageRectangle>
+												<ConnectingPlantLoopHandle>-1</ConnectingPlantLoopHandle>
+												<ConnectingAirLoopHandle>-1</ConnectingAirLoopHandle>
+												<LoopType>3</LoopType>
+												<SubLoopType>-1</SubLoopType>
+												<PlantLoopType>-1</PlantLoopType>
+												<AirLoopDuctType>-1</AirLoopDuctType>
+												<ComponentType>-1</ComponentType>
+												<Location>-1</Location>
+												<ConnectionOffset> 20.0000</ConnectionOffset>
+												<Editable>1</Editable>
+												<ZoneBranchFlag>0</ZoneBranchFlag>
+												<Orientation>-1</Orientation>
+												<WaterInConnectionOrientation>3</WaterInConnectionOrientation>
+												<WaterOutConnectionOrientation>3</WaterOutConnectionOrientation>
+												<AirInConnectionOrientation>3</AirInConnectionOrientation>
+												<AirOutConnectionOrientation>-1</AirOutConnectionOrientation>
+												<WaterInConnection>0</WaterInConnection>
+												<WaterOutConnection>0</WaterOutConnection>
+												<AirInConnection>0</AirInConnection>
+												<AirOutConnection>0</AirOutConnection>
+												<WaterInConnected>0</WaterInConnected>
+												<WaterOutConnected>0</WaterOutConnected>
+												<AirInConnected>0</AirInConnected>
+												<AirOutConnected>0</AirOutConnected>
+												<FanPlacement>0</FanPlacement>
+												<WaterInConnectionCoordinate>
+														<Point3D>      0.0000000000000000;       0.0000000000000000;       0.0000000000000000</Point3D>
+												</WaterInConnectionCoordinate>
+												<WaterOutConnectionCoordinate>
+														<Point3D>      0.0000000000000000;       0.0000000000000000;       0.0000000000000000</Point3D>
+												</WaterOutConnectionCoordinate>
+												<AirInConnectionCoordinate>
+														<Point3D>      0.0000000000000000;       0.0000000000000000;       0.0000000000000000</Point3D>
+												</AirInConnectionCoordinate>
+												<AirOutConnectionCoordinate>
+														<Point3D>      0.0000000000000000;       0.0000000000000000;       0.0000000000000000</Point3D>
+												</AirOutConnectionCoordinate>
+												<Attributes>
+												</Attributes>
+												<ZoneComponentAttributeList>
+												</ZoneComponentAttributeList>
+									</ExtractGrille>
+									</HVACZoneComponent>

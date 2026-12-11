@@ -1,0 +1,87 @@
+<HVACComponent type="Zone ADU PIU intake louvre">
+														<ImageRectangle>
+															<ObjectIDs handle="157919" buildingHandle="-1" buildingBlockHandle="-1" zoneHandle="-1" surfaceIndex="-1" openingIndex="-1"></ObjectIDs>
+															<ImageTextureIndex>85</ImageTextureIndex>
+															<MaskTextureIndex>86</MaskTextureIndex>
+															<SelectedImageTextureIndex>87</SelectedImageTextureIndex>
+															<InactiveImageTextureIndex>88</InactiveImageTextureIndex>
+															<Textured>1</Textured>
+															<Masked>1</Masked>
+															<SelectedImage>1</SelectedImage>
+															<InactiveImage>1</InactiveImage>
+															<Color>0</Color>
+															<Active>1</Active>
+															<Vertices>
+																<Point3D>    902.6119869625864567;    -651.7599052614489210;       0.0000000000000000</Point3D>
+																<Point3D>    966.6119869625864567;    -651.7599052614489210;       0.0000000000000000</Point3D>
+																<Point3D>    966.6119869625864567;    -523.7599052614489210;       0.0000000000000000</Point3D>
+																<Point3D>    902.6119869625864567;    -523.7599052614489210;       0.0000000000000000</Point3D>
+															</Vertices>
+															<Range>
+																<Org>
+																	<Point3D>      0.0000000000000000;      92.0000000000000000;       0.0000000000000000</Point3D>
+																</Org>
+																<End>
+																	<Point3D>     63.0000000000000000;     127.0000000000000000;       0.0000000000000000</Point3D>
+																</End>
+															</Range>
+														</ImageRectangle>
+														<ConnectingPlantLoopHandle>-1</ConnectingPlantLoopHandle>
+														<ConnectingAirLoopHandle>157922</ConnectingAirLoopHandle>
+														<LoopType>0</LoopType>
+														<SubLoopType>-1</SubLoopType>
+														<PlantLoopType>-1</PlantLoopType>
+														<AirLoopDuctType>-1</AirLoopDuctType>
+														<ComponentType>18</ComponentType>
+														<Location>-1</Location>
+														<ConnectionOffset> 40.0000</ConnectionOffset>
+														<Editable>0</Editable>
+														<ZoneBranchFlag>1</ZoneBranchFlag>
+														<Orientation>-1</Orientation>
+														<WaterInConnectionOrientation>3</WaterInConnectionOrientation>
+														<WaterOutConnectionOrientation>3</WaterOutConnectionOrientation>
+														<AirInConnectionOrientation>0</AirInConnectionOrientation>
+														<AirOutConnectionOrientation>157922</AirOutConnectionOrientation>
+														<WaterInConnection>0</WaterInConnection>
+														<WaterOutConnection>0</WaterOutConnection>
+														<AirInConnection>1</AirInConnection>
+														<AirOutConnection>0</AirOutConnection>
+														<WaterInConnected>0</WaterInConnected>
+														<WaterOutConnected>0</WaterOutConnected>
+														<AirInConnected>1</AirInConnected>
+														<AirOutConnected>0</AirOutConnected>
+														<FanPlacement>0</FanPlacement>
+														<WaterInConnectionCoordinate>
+																<Point3D>      0.0000000000000000;       0.0000000000000000;       0.0000000000000000</Point3D>
+														</WaterInConnectionCoordinate>
+														<WaterOutConnectionCoordinate>
+																<Point3D>      0.0000000000000000;       0.0000000000000000;       0.0000000000000000</Point3D>
+														</WaterOutConnectionCoordinate>
+														<AirInConnectionCoordinate>
+																<Point3D>     31.0000000000000000;     -34.0000000000000000;       0.0000000000000000</Point3D>
+														</AirInConnectionCoordinate>
+														<AirOutConnectionCoordinate>
+																<Point3D>      0.0000000000000000;       0.0000000000000000;       0.0000000000000000</Point3D>
+														</AirOutConnectionCoordinate>
+														<Attributes>
+															<Attribute name="RT2012Data">UNKNOWN</Attribute>
+															<Attribute name="LoadedFromTemplate">1</Attribute>
+															<Attribute name="AvailabilitySchedule">2</Attribute>
+														</Attributes>
+														<ZoneComponentAttributeList>
+															<HVACAttributeList buildingZoneHandle="17114">
+																<Attributes>
+																	<Attribute name="RT2012Data">UNKNOWN</Attribute>
+																	<Attribute name="LoadedFromTemplate">1</Attribute>
+																	<Attribute name="AvailabilitySchedule">2</Attribute>
+																</Attributes>
+															</HVACAttributeList>
+															<HVACAttributeList buildingZoneHandle="16445">
+																<Attributes>
+																	<Attribute name="RT2012Data">UNKNOWN</Attribute>
+																	<Attribute name="LoadedFromTemplate">1</Attribute>
+																	<Attribute name="AvailabilitySchedule">2</Attribute>
+																</Attributes>
+															</HVACAttributeList>
+														</ZoneComponentAttributeList>
+												</HVACComponent>
