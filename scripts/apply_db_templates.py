@@ -88,8 +88,11 @@ def main():
         if d.get('equip') is not None: aov.update(MiscellaneousOn='1' if d['equip'] > 0 else '0', MiscellaneousValue=f"{d['equip']:.2f}")
         if d.get('process') is not None: aov.update(ProcessOn='1' if d['process'] > 0 else '0', ProcessValue=f"{d['process']:.2f}")
         if d.get('fuel'): aov['ProcessFuel'] = d['fuel']
-        if d.get('heat_sp') is not None: aov['HeatingDesignSetPointTemperature'] = f"{d['heat_sp']:g}"
+        # a heating setpoint is only written when it is a real one; 0 / blank keeps the base template default
+        # (Project F: 0 meant 'no heating' and broke the model). Turn heating off with zone HeatingOn=0 instead.
+        if d.get('heat_sp'): aov['HeatingDesignSetPointTemperature'] = f"{d['heat_sp']:g}"
         if d.get('cool_sp') is not None: aov['ActiveCoolingDesignSetPointTemperature'] = f"{d['cool_sp']:g}"
+        if d.get('cool_sp') is not None and d['cool_sp'] > 28: aov['CoolingSetBackSetPointTemperature'] = f"{d['cool_sp']:g}"
         if d.get('oa_pp') is not None: aov['MinFreshAir'] = f"{d['oa_pp']:g}"
         if d.get('oa_pa') is not None: aov['MinFreshAirPerArea'] = f"{d['oa_pa']:g}"
         # v3: project schedule library (DB Ids >= 10000), DHW only where a heater serves (plumbing drawings)
@@ -203,8 +206,13 @@ def main():
             return seg.replace('<Opening type="Window">', '<Opening type="Hole">', 1)
         if g not in gmap: return seg
         cnt[g] += 1
+        # Openings: change ONLY the GlazingType value, in place. Adding GlazingTemplateId to an <Opening> or moving GlazingType
+        # to the end of its list made DB 7.3.1 drop the whole building on XML import ("converting from version 2", empty
+        # model; Project F 11 Dec 2026, isolated by import tests). The glazing template goes on the wall (wallfix) and zone.
+        if '<Attribute key="GlazingType">' in seg:
+            return re.sub(r'(<Attribute key="GlazingType">)[^<]*(<)', lambda q: q.group(1) + str(gmap[g][1]) + q.group(2), seg, count=1)
         a_ = seg.find('<Attributes>'); b_ = seg.find('</Attributes>', a_)
-        return seg[:a_] + set_attrs(seg[a_:b_], {'GlazingTemplateId': gmap[g][0], 'GlazingType': gmap[g][1]}) + seg[b_:]
+        return seg[:a_] + set_attrs(seg[a_:b_], {'GlazingType': gmap[g][1]}) + seg[b_:]
     if wins: x = re.sub(r'<Opening type="Window">.*?</Opening>', fix, x, flags=re.S)
     print('windows assigned', dict(cnt), 'poorly matched', far)
     def wallfix(m):

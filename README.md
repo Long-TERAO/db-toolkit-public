@@ -330,3 +330,103 @@ python3 scripts/verify_final_xml.py out.xml --source source.xml ...
   first), compile-check the scripts, then commit and push both repos.
 - Renamed for the public copy: the hole construction (was named after a project) -> `HOLE open` (add_openings.py,
   vp_add.py; holes are still detected by the window name "... HOLE"); upgrade_input_xlsx.py example flag -> `--prefill`.
+
+## v7.5 additions (Project F Project F, 11 Dec 2026) - ODA File Converter bundled (private repo only)
+* Revit sheet DWGs (AC1021) and AC1024 xrefs lost model space in LibreDWG on this project (0 entities). The fix is
+  ODA File Converter to AutoCAD 2018 on the user's computer, and the installer is not reachable from the session
+  network (opendesign.com is blocked; ODA has no GitHub release).
+* `vendor/oda/ODAFileConverter_QT6_lnxX64_11dll_27.11.deb` (ODA 27.11, 59 MB, sha256 a3d7b9a3...a9143) is kept in
+  the PRIVATE repo for team use. `tools/publish_public.py` skips `vendor/`: never publish ODA's installer.
+* `scripts/dwg2018.sh "<folder>"`: headless converter for the device_bash VM (same as the dwg-to-2018-oda skill).
+  Flow: clone the private repo in the cloud -> `device_commit_files` the .deb into a connected folder (e.g.
+  `<project>/03. Template/tools/`) -> write dwg2018.sh in device_bash -> run it on a copy of the DWGs.
+  12 drawings (AC1018/1021/1024) converted in one pass, ~0.6 s each.
+* Refresh the .deb when ODA releases a new version (download in the built-in browser; the user answers the save dialog).
+
+### v7.5 script fixes (Project F Project F, 11 Dec 2026)
+* `denotch.py`: a thin zone (duct shaft) whose sides snapped to one line returned None and crashed the level; it now
+  keeps the unsnapped polygon.
+* `build_zones.py`: level key `"prefix": false` (plenum / void levels) and names that already start with the level code
+  are no longer prefixed twice ("L1 L1 OFFICE").
+* `write_idf.py`: Zone volume written explicitly (area x height). E+ reported "not possible to calculate the volume" for
+  zones whose neighbours split the edges differently, although every face was present.
+* Ceiling + plenum models: derive plenums / roof voids from the SAME simplified room polygons (coverage_simplify before
+  splitting by the slab), never with `union(...).buffer(-e)` (erodes every edge by e -> 1 mm gaps -> interior walls
+  became exterior). Use mitred buffers (`join_style=2`) for any buffer-union trick.
+* Example: `examples/PRJF` (make_model.py = generic ceiling/plenum/roof-void/interstitial builder).
+* `build_zones.py` (v7.5b): exterior-wall candidates from ALL levels are matched on the same wall line; facing parts with
+  overlapping height become InteriorWall. Before, a full-height zone (chiller yard 0-10 m) next to a GF room (0-4.07)
+  with an L1 room above got an "exterior" wall over 4.07 m: Project F exterior wall 13,146 -> 5,351 m2, and wall HOLEs /
+  windows were being placed on walls that face L1 rooms. Check E+ exterior wall area vs perimeter x height after building.
+* Partly drawn partitions with a sliding door (Project F white changing airlocks): close the gap with a --extra barrier
+  line on the wall line (the user: "the narrow strip counts as wall, it's a sliding door").
+* Louvred plant yards (chiller yard behind a movable louvre wall): keep the zone, unconditioned, full height, and put
+  `--wall-holes` on its exterior walls (user choice, Project F).
+* **Open areas split by nearest tag (Project F v3, user screenshot of DB):** raster_zones splits a wall-less area with several
+  tags along Voronoi lines -> 45-60 deg staircases on the 50 mm grid. Every zone derived from them (plenums, voids, the
+  slab outline that cuts GF rooms) inherits the staircase and DB shows it as jagged blocks and sliver surfaces.
+  Rules: (1) never use a dropped Voronoi region (walkable ceiling, suspended ceiling) to define the slab; draw the L1 block
+  outline from walls and let the big room (AHU room) fill what the walled rooms leave; (2) re-cut every open multi-tag
+  area with straight lines sized to the tag areas or along the drawn edge; (3) check tags that sit outside their room
+  (Revit tags can be dragged away: CA-722/723 were over the walkable ceiling, the real WCs had no tag); (4) gate the IDF
+  on a geometry-quality check: no zone with > 2 edges < 450 mm or any non-45/90 diagonal (examples/PRJF/pipeline.sh);
+  (5) a small GF room under a slab: majority decides (not a 20 m2 threshold), or it punches a roof void through L1.
+* **DB 7.3.1 IDF import, Project F round 1 (read back from the user's export):**
+  - DB MERGES adjacent coplanar windows of one construction into one opening: 254 IDF fenestrations -> 39 DB openings,
+    total area identical (608.8 + 752.0 = 1360.8 m2). Compare opening AREA per construction, not the count.
+  - DB DROPS a zone that would need a hole in a block: a 0-10 m duct shaft inside the 0-4.07 production block and the
+    interstitial; a 4.07 m room surrounded on all sides by 2.7 m rooms + plenum. Give such islands the neighbours'
+    height (shaft -> 0-4.07 under the interstitial; room -> 2.7 + plenum). make_model.py does it automatically.
+  - North axis 259.6 written in the IDF Building object IS read by DB (Site SiteOrientation = 259.6).
+* `scripts/vp_xml.py` (new, Project F): virtual partitions set directly in the DB export, no HOLE pairs in the IDF and no
+  extra import round. Each <InternalPartition> (start/end point + height) is matched to model.json InteriorWalls; Virtual
+  when both zones are void types (plenum / roof void / interstitial) or the pair has < 35 % drawn wall (vp_find.py) and is
+  the same room in pieces or listed with --open. Partitions only exist INSIDE a block: open boundaries between blocks of
+  different height stay walls. verify_final_xml.py: 36 virtual partitions, RESULT OK.
+* Schedules: with the workbook schedule columns empty, apply_db_templates.py inherits the base library template's
+  schedules (Project F: occupancy and fresh air "Off 24/7" (7) on 24/7 cleanrooms). Always fill Occupancy / Lighting /
+  Equipment / Fresh-air schedule Ids (2 = On 24/7, ASHRAE 90.1 Occupancy - Office 6024, - Restaurant 6029 in the team file)
+  and read MechanicalVentilationSchedule back per zone before delivery.
+* zone_case.py: GF / LG / UG / RF recognised as level codes. zone_areas.py: any level code, tolerant name match (case,
+  punctuation, &amp;).
+* **CONFIRMED (Project F, DB 7.3.1.003, user import tests 11 Dec 2026): never add attributes to an <Opening> or reorder them.**
+  apply_db_templates.py wrote GlazingTemplateId on each window and moved GlazingType to the end of the list -> DB showed
+  "converting from version 2 to 7" and imported an EMPTY model (site + libraries, no building), no error message.
+  Import tests: export alone OK; + library rows OK; + zone attributes OK; + opening edits -> empty. Fixed: only the
+  GlazingType VALUE is changed in place; the glazing template goes on the wall surface and zone. Holes (type="Hole") and
+  InternalPartition type="Virtual" import fine (PRJF_final_v2: 6 holes, 36 virtual partitions).
+* When a final XML imports empty: bisect with the user in ONE round using variant files (library only / + zones /
+  + openings), each imported into File > New. Check the .dsb DB writes: it is a zip; zone names absent = building dropped.
+
+### v7.6 (Project F, 11 Dec 2026)
+- `scripts/add_constructions.py in.xml spec.json out.xml`: adds the project's OWN construction set (one Constructions row per element, cloned from a library row, own layers, own colour as Delphi TColor R+256G+65536B) plus an own Construction Template, sets the building Construction tab, and remaps the per-surface IDF construction ids in place. Rules pick per surface: partitions touching a zone set (e.g. cleanroom zones) get panel walls; block floors whose adjacency area is mostly a zone set under a void block get the walkable-ceiling construction. Only values change and rows are appended (safe for DB 7.3.1). Example spec: examples/PRJF/constr_spec.json.
+- `verify_final_xml.py --own-constructions`: checks every construction id used exists instead of comparing with the source export.
+- The DB to-do for the user goes first in every delivery, in a highlighted block, separate from the technical detail.
+- `scripts/hvac_fill_groups.py export.xml plan.json out.xml`: fills each Detailed-HVAC zone group from ITS OWN seed zone (ADU-only, fan coil, VRF, PTAC groups can differ), with the DB labels BLOCKTITLE:ZONE ('-' -> 'X'). Then set the design values with apply_db_hvac.py --edits (examples/PRJF/hvac_edits.json).
+- DB set-up that works: one ADU-only zone group per AHU loop, and zone-unit groups (FCU / VRF / PTAC) in their own groups. DB hangs those on an extra "Air Loop" (zone-unit fresh air); keep it as the fresh-air system. Never put a zone unit and an AHU terminal in the same group.
+- Heating setpoint 0 is NOT "no heating" (DB: "Invalid heating setpoint temperatures (setback > setpoint)", and it breaks the model). Keep the base template setpoint/setback; for a building without heating set zone HeatingOn=0, remove the HW loop and boiler, and turn water heating coils into electric coils with availability Off 24/7 (7), unconnected (ConnectingPlantLoopHandle -1, Water*Connected 0). Zone-unit coils (fan coils) are also stored PER ZONE in each <HVACAttributeList buildingZoneHandle=..> of the group: change Type / ComponentType / AvailabilitySchedule there too, or E+ stops with "Coil:Heating:Water ... was not found on any plant loops"; check that no Coil:Heating:Water is left. apply_db_templates.py no longer writes a 0 heating setpoint.
+- Project F 12 Dec: equipment schedules give PER-UNIT airflow ("AHU-01/02 170,000 m3/h" = each unit). Check the HVAC sheet totals against the cooling-load calculation (cleanroom calc: 339,840 m3/h for AHU-01+02) before writing flows. Run the DB export's Proposed.idf with design days only (SimulationControl: weather file No) and compare each AirLoopHVAC "Adjusted Cooling Design Air Flow Rate" in eplusout.eio with the design flow: a ratio near 1.5-2 means the flows are per unit.
+- The extra "Air Loop" DB adds for zone-unit groups autosizes as a full CAV system (27.8 m3/s at Project F, double cooling). Make it the fresh-air system: AHU Recirculation 0, ADU MaximumAirFlowRate per zone = zone outdoor air (DesignSpecification:OutdoorAir x area / occupants from the IDF + eio), loop / OA / fan flow = their sum.
+
+## v7.7 additions (Project F, 12 Dec 2026)
+New scripts:
+- `heating_off.py in.xml out.xml --base "PRJF - Warehouse=<base Id>,..."`: heating off the safe way. It restores the template heating setpoint and setback (never 0), sets zone HeatingOn 0, removes the HW loop and boiler, and converts the water heating coils to electric, unplugged and Off 24/7. It does this in the components AND in the per-zone HVACAttributeList records. Prints RESULT: OK when no Coil:Heating:Water and no reference to the loop handle are left.
+- `fresh_air_loop.py final.xml Proposed.idf eplusout.eio out.xml`: turns DB's extra zone-unit "Air Loop" into the fresh-air system.
+  - Each zone terminal gets the zone's outdoor air, from DesignSpecification:OutdoorAir x occupants / area.
+  - It writes the loop / AHU (Recirculation 0) / OA / fan edits for apply_db_hvac.
+- `ashrae901_defaults.py spec.json --edits e.json`: ASHRAE 90.1 values for every HVAC input the MEP data does not give (user rule).
+  - Chiller / DX / VRF minimum efficiencies as fan-removed COPs (G3.1.2.1 method).
+  - Baseline fan power (G3.1.2.10) converted to PressureRise, split between supply and return.
+  - Zone-unit fans at 0.3 W/cfm.
+  - Example: examples/PRJF/ashrae_spec.json.
+- `zone_loads_xml.py in.xml loads.json out.xml`: per-zone equipment / process W/m2 from the MEP calculations (in-place zone values).
+
+Lessons:
+- Equipment schedules list PER-UNIT airflow and capacity. Check loop totals against the load calculation.
+- Check every user-exported Proposed.idf with a design-day run. Compare the "Adjusted Cooling Design Air Flow Rate" of each AirLoopHVAC with the design flow, and the coil kW with the MEP calc.
+- MEP W/m2 densities for offices, corridors and changing rooms are sizing allowances (fresh air + margin): never turn them into equipment gains.
+  - Use them only where they are real equipment heat: machine heat lists, electrical / IT rooms.
+  - Cleanroom room loads = design airflow x 1.2 x (room - supply) K.
+- DB's template pump head is 20 kPa; set the drawn head (primary + secondary).
+- Annual runs: put the team's EPW in the project folder; the run takes about 5 min for 173 zones.
+- File clean-up: rm in connected folders can be blocked even with delete permission. Move superseded files to `_to_delete/` and let the user delete it.

@@ -107,12 +107,15 @@ def run_level(zones, short=450, min_area=1.5, rep=None, lvl=''):
         mrr = P.minimum_rotated_rectangle; e = list(mrr.exterior.coords)
         w = min(math.dist(e[0], e[1]), math.dist(e[1], e[2]))
         Q = None if P.area < min_area * 1e6 or w < 2 * short else denotch_poly(P, short)
-        newp.append(_poly(Q) if Q is not None else P)
+        q = _poly(Q) if Q is not None else None
+        newp.append(q if q is not None else P)
     # level-wide snap
     xs = [x for p in newp for x, y in p.exterior.coords]; ys = [y for p in newp for x, y in p.exterior.coords]
     mx, my = canon(xs), canon(ys)
-    newp = [Polygon([(mx[x], my[y]) for x, y in p.exterior.coords]) for p in newp]
-    newp = [p if p.is_valid else _poly(shapely.make_valid(p)) for p in newp]
+    snapped = [Polygon([(mx[x], my[y]) for x, y in p.exterior.coords]) for p in newp]
+    # a thin zone (shaft) can collapse when its sides snap to one line: keep it unsnapped then (Project F, Dec 2026)
+    newp = [(s if s.is_valid else _poly(shapely.make_valid(s))) or p for s, p in zip(snapped, newp)]
+    newp = [s if s.area > 0.3 * p.area else p for s, p in zip(newp, orig)]
     # plate
     parts = list(plate0.geoms) if plate0.geom_type == 'MultiPolygon' else [plate0]
     plate = []

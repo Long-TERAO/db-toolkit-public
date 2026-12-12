@@ -14,12 +14,16 @@ def BLK(n):
         if f' {k} ' in f' {n} ': return v
     return DEF
 x=open(sys.argv[1],encoding='iso-8859-15').read()
-fin={t.lower():t for t in set(re.findall(r'key="Title">(L\dR? [^<(]*)<',x))}
+_k=lambda t: re.sub(r'[^a-z0-9]', '', t.lower())   # tolerant match: case / punctuation changed by the naming steps
+import html as _h
+fin={_k(_h.unescape(t)):_h.unescape(t) for t in set(re.findall(r'key="Title">((?:L\d+R?|GF|B\d+|LG|UG|RF|INTERSTITIAL) [^<]*)<',x))}
 src=openpyxl.load_workbook(sys.argv[2])['Zones']
 rows=[]
 for r in src.iter_rows(min_row=2,values_only=True):
     if not r[1] or r[1]=='TOTAL': continue
-    n=fin[r[1].lower()]; p=n.split()[0]
+    n=fin.get(_k(r[1])) or fin.get(_k('L1 '+r[1])) or fin.get(_k(r[1].split(' ',1)[-1]))
+    if n is None: print('  not in final XML:', r[1]); continue
+    p=n.split()[0]
     m=re.match(r'([A-Z]+)(\d+)(R?)$',p); lvl=(m.group(1)+m.group(2).zfill(2)+(' Roof zone' if m.group(3) else '')) if m else p
     rows.append([lvl,BLK(n),n,r[2],r[3],r[6]])
 order={l:i for i,l in enumerate(sorted({r[0] for r in rows},key=lambda l:(l.split()[0],len(l))))}

@@ -8,6 +8,7 @@ ap = argparse.ArgumentParser(); ap.add_argument('xml'); ap.add_argument('--sourc
 ap.add_argument('--building'); ap.add_argument('--block-prefix', default=None)
 ap.add_argument('--no-blocks-ok', action='store_true', help='project has no component blocks (Project A v7)')
 ap.add_argument('--no-virtual-ok', action='store_true', help='project has no virtual partitions')
+ap.add_argument('--own-constructions', action='store_true', help='project construction set added by add_constructions.py: check ids exist instead of = source')
 ap.add_argument('--acr', default='', help='project acronyms kept upper case, e.g. PB,MSB,QC')
 a = ap.parse_args()
 x = open(a.xml, encoding='iso-8859-15', newline='').read(); R = []
@@ -28,8 +29,15 @@ if a.source:
     ms2 = [m for m in re.finditer(r'\r?\n\t\t\t\t<Attributes>(.*?)\r?\n\t\t\t\t</Attributes>', s, re.S) if re.match(r'\s*</Building>', s[m.end():m.end() + 40])]
     S = dict(re.findall(r'<Attribute key="([^"]+)">([^<]*)<', ms2[-1].group(1)))
     keys = [k for k in S if k.endswith('Constr')] + ['ConstructionTemplateId', 'InfiltrationValue']
-    bad = [k for k in keys if B.get(k) != S.get(k)]
-    res('building construction data = source', not bad, f'{len(keys)} keys; differ: {bad[:6]}')
+    if a.own_constructions:
+        ti = x.find('<Table name="Constructions"'); cids = set(re.findall(r'<Row>#(\d+) #', x[ti:x.find('</Table>', ti)]))
+        ti = x.find('<Table name="ConstructionTemplates"'); tids = set(re.findall(r'<Row>#(\d+) #', x[ti:x.find('</Table>', ti)]))
+        bad = [k for k in keys if k.endswith('Constr') and B.get(k) and B.get(k) not in cids] + ([] if B.get('ConstructionTemplateId') in tids else ['ConstructionTemplateId'])
+        used = set(re.findall(r'<Attribute key="\w*Constr">(\d+)<', x)); bad += ['surface->%s' % u for u in used - cids]
+        res('own construction set: every id exists', not bad, f'missing: {bad[:6]}')
+    else:
+        bad = [k for k in keys if B.get(k) != S.get(k)]
+        res('building construction data = source', not bad, f'{len(keys)} keys; differ: {bad[:6]}')
     # construction data must not sit on any other depth-4 list (assembly-library items)
     stray = [m for m in re.finditer(r'\r?\n\t\t\t\t<Attributes>(.*?)\r?\n\t\t\t\t</Attributes>', x, re.S) if 'WallConstr' in m.group(1) and m.start() != ms[-1].start()]
     res('no construction data on library items', not stray, f'{len(stray)} stray lists')

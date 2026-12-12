@@ -53,6 +53,57 @@ def convex_parts(g):
 def ok_piece(g):
     return g.geom_type == 'Polygon' and g.area > 1e-3 and not g.buffer(-0.02).is_empty
 
+def match_cross_level_walls(EXT, add):
+    """Exterior wall candidates from all levels: parts that face another zone's candidate on the same wall line with an
+    overlapping height become InteriorWall (a tall zone next to a room on an upper level: Project F, Dec 2026); the rest
+    stays ExteriorWall. Walls are rectangles in (u along the line, z)."""
+    from shapely.geometry import box as _box
+    from shapely.ops import unary_union as _uu
+    import math as _m
+    n = len(EXT); used = [[] for _ in range(n)]
+    def frame(c):
+        s, p, q, z0, z1 = c; L = _m.dist(p, q); d = ((q[0] - p[0]) / L, (q[1] - p[1]) / L); return p, d, L
+    def on_line(p, d, v): return abs((v[0] - p[0]) * d[1] - (v[1] - p[1]) * d[0]) < 1e-4
+    keyed = {}
+    for i, c in enumerate(EXT):    # bucket by line (direction-free) to keep it fast
+        p, d, L = frame(c)
+        if d[0] < 0 or (abs(d[0]) < 1e-9 and d[1] < 0): d = (-d[0], -d[1])
+        off = round(p[0] * d[1] - p[1] * d[0], 3); keyed.setdefault((round(d[0], 4), round(d[1], 4), off), []).append(i)
+    for idx in keyed.values():
+        for a in range(len(idx)):
+            i = idx[a]; si, pi, qi, a0, a1 = EXT[i]; p, d, L = frame(EXT[i])
+            for j in idx[a + 1:]:
+                sj, pj, qj, b0, b1 = EXT[j]
+                if sj['id'] == si['id']: continue
+                if not (on_line(p, d, pj) and on_line(p, d, qj)): continue
+                u = lambda v: (v[0] - p[0]) * d[0] + (v[1] - p[1]) * d[1]
+                if u(qj) - u(pj) > 0: continue          # same orientation = same side, not facing each other
+                u0, u1 = max(0, min(u(pj), u(qj))), min(L, max(u(pj), u(qj))); z0, z1 = max(a0, b0), min(a1, b1)
+                if u1 - u0 < 1e-3 or z1 - z0 < 1e-3: continue
+                P0 = (p[0] + d[0] * u0, p[1] + d[1] * u0); P1 = (p[0] + d[0] * u1, p[1] + d[1] * u1)
+                add('InteriorWall', [(P0[0], P0[1], z0), (P1[0], P1[1], z0), (P1[0], P1[1], z1), (P0[0], P0[1], z1)], [si['id'], sj['id']], si['zone'] + ' / ' + sj['zone'])
+                used[i].append(_box(u0, z0, u1, z1))
+                pj_, dj, Lj = frame(EXT[j]); uj = lambda v: (v[0] - pj_[0]) * dj[0] + (v[1] - pj_[1]) * dj[1]
+                w0, w1 = sorted((uj(P0), uj(P1))); used[j].append(_box(w0, z0, w1, z1))
+    for i, c in enumerate(EXT):
+        s, p, q, z0, z1 = c; _, d, L = frame(c)
+        R = _box(0, z0, L, z1)
+        if used[i]: R = R.difference(_uu(used[i]))
+        for g in (R.geoms if hasattr(R, 'geoms') else [R]):
+            if g.is_empty or g.area < 1e-4: continue
+            us = sorted(set(round(x, 6) for x, y in g.exterior.coords)); zs = sorted(set(round(y, 6) for x, y in g.exterior.coords))
+            for k in range(len(zs) - 1):          # rows of rectangles
+                run = None
+                for m in range(len(us) - 1):
+                    cell = _box(us[m], zs[k], us[m + 1], zs[k + 1])
+                    inside = cell.area > 1e-9 and g.buffer(1e-7).contains(cell)
+                    if inside and run is None: run = us[m]
+                    if (not inside or m == len(us) - 2) and run is not None:
+                        e = us[m + 1] if inside else us[m]
+                        A = (p[0] + d[0] * run, p[1] + d[1] * run); B = (p[0] + d[0] * e, p[1] + d[1] * e)
+                        add('ExteriorWall', [(A[0], A[1], zs[k]), (B[0], B[1], zs[k]), (B[0], B[1], zs[k + 1]), (A[0], A[1], zs[k + 1])], [s['id']], s['zone'])
+                        run = None
+
 def main():
     ap = argparse.ArgumentParser(); ap.add_argument('zones'); ap.add_argument('model'); ap.add_argument('--png')
     a = ap.parse_args()
@@ -77,10 +128,11 @@ def main():
             t = z.get('tag_area'); d = f"  tag {t}  diff {100*(p.area/1e6-t)/t:+.0f}%" if t else ''
             print(f"  {z['name']:<30} {z['type']:<14} {p.area/1e6:8.1f} m2{d}")
             pts = ccw([(round((x - OX) / 1000, 4), round((y - OY) / 1000, 4)) for x, y in z['polygon']])
-            spaces.append(dict(id=f"sp{len(spaces)+1}", name=z['name'], zone=f"{L.get('code','L'+str(li+1))} {z['name']}",
+            spaces.append(dict(id=f"sp{len(spaces)+1}", name=z['name'], zone=(z['name'] if L.get('prefix') is False or z['name'].startswith(L.get('code', '') + ' ') else f"{L.get('code','L'+str(li+1))} {z['name']}"),
                                type=z['type'], lvl=li, level=L['name'], z0=L['z0'], h=z.get('height', L['height']), poly=pts, tag=t))
     surfs = []
     def add(t, pts, adj, nm): surfs.append(dict(type=t, pts=pts, adj=adj, name=nm))
+    EXT = []
     for li in range(len(Z['levels'])):
         sps = [s for s in spaces if s['lvl'] == li]
         allv = set(v for s in sps for v in s['poly']); segs = {}
@@ -94,7 +146,7 @@ def main():
         for k, lst in segs.items():
             s, p, q = lst[0]; z0 = s['z0']; z1 = z0 + s['h']
             pts = [(p[0], p[1], z0), (q[0], q[1], z0), (q[0], q[1], z1), (p[0], p[1], z1)]
-            if len(lst) == 1: add('ExteriorWall', pts, [s['id']], s['zone'])
+            if len(lst) == 1: EXT.append((s, p, q, z0, z1))
             elif len(lst) == 2:
                 t2 = lst[1][0]; a0, a1 = s['z0'], s['z0'] + s['h']; b0, b1 = t2['z0'], t2['z0'] + t2['h']
                 lo_, hi_ = max(a0, b0), min(a1, b1)
@@ -102,9 +154,9 @@ def main():
                 if hi_ - lo_ > 1e-3: add('InteriorWall', wp(lo_, hi_), [s['id'], t2['id']], s['zone'] + ' / ' + t2['zone'])
                 for zz, c0, c1, pp, qq in ((s, a0, a1, p, q), (t2, b0, b1, q, p)):   # parts of the taller zone above/below the neighbour
                     for e0, e1 in ((c0, min(c1, lo_)), (max(c0, hi_), c1)):
-                        if e1 - e0 > 1e-3:
-                            add('ExteriorWall', [(pp[0], pp[1], e0), (qq[0], qq[1], e0), (qq[0], qq[1], e1), (pp[0], pp[1], e1)], [zz['id']], zz['zone'])
+                        if e1 - e0 > 1e-3: EXT.append((zz, pp, qq, e0, e1))
             else: print('WARNING: edge shared by >2 zones', [x[0]['zone'] for x in lst]); ok = False
+    match_cross_level_walls(EXT, add)
     air = {tuple(x) for x in Z.get('air_boundaries', [])}
     nlev = len(Z['levels'])
     for li in range(nlev):

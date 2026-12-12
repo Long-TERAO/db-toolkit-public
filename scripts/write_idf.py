@@ -72,7 +72,9 @@ def main():
         nm = f"{code} - {g} {d['description']}".replace(',', ' -').replace(';', ' -').strip()[:90]; GLZ[g] = nm
         obj('WindowMaterial:SimpleGlazingSystem', nm + ' glass', d['u'], d['shgc'], d['vt']); obj('Construction', nm, nm + ' glass')
     zn = lambda sid: sp[sid]['zone']
-    for s in M['spaces']: obj('Zone', s['zone'], '0', '0', '0', '0', '1', '1', s['h'], 'autocalculate', 'autocalculate')
+    from shapely.geometry import Polygon as _P
+    # explicit volume (area x height): E+ cannot always compute it when neighbours split edges differently (Project F, Dec 2026)
+    for s in M['spaces']: obj('Zone', s['zone'], '0', '0', '0', '0', '1', '1', s['h'], f"{_P(s['poly']).area * s['h']:.3f}", 'autocalculate')
     CT = {'ExteriorWall': ('Wall', EXT, 'Outdoors', '', 'SunExposed', 'WindExposed'), 'SlabOnGrade': ('Floor', 'Ground Slab', 'Ground', '', 'NoSun', 'NoWind'),
           'Roof': ('Roof', 'Roof', 'Outdoors', '', 'SunExposed', 'WindExposed'), 'ExposedFloor': ('Floor', 'Int Floor', 'Outdoors', '', 'NoSun', 'WindExposed')}
     for key, t in (('walls', 'ExteriorWall'), ('slab', 'SlabOnGrade'), ('roof', 'Roof'), ('exposed', 'ExposedFloor')):
