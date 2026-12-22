@@ -430,3 +430,17 @@ Lessons:
 - DB's template pump head is 20 kPa; set the drawn head (primary + secondary).
 - Annual runs: put the team's EPW in the project folder; the run takes about 5 min for 173 zones.
 - File clean-up: rm in connected folders can be blocked even with delete permission. Move superseded files to `_to_delete/` and let the user delete it.
+
+## v7.8 additions (Project A v12, 18-22 Dec 2026)
+- `scripts/merge_windows.py model.idf`: DesignBuilder's IDF import drops one window of every pair that touches end to end
+  on the same wall (same construction, sill and head; gap < 5 mm). Run it right after add_openings, before vp_add /
+  internal_glazing; it joins each touching run into one window, glass area unchanged (Project A v12: 4 of 28 GL01 lost before).
+- `scripts/comnet_loads.py COMNET.xlsx [--space REGEX] [--json out.json]`: reads COMNET Appendix B (Modeling Data) and
+  gives per space type, in SI: receptacle W/m2, occupancy m2/person, sensible / latent W/person, ventilation L/s-m2,
+  process gas and refrigeration W/m2, DHW W/person and the Appendix C schedule. Use it when the user asks for COMNET
+  default loads (Project A: "use the COMNET baseline value for process load until the real values exist").
+  The spreadsheet itself is in `vendor/comnet/` (private repo only, registration-protected source; not published).
+- COMNET for manufacturing gives only placeholders (detailed manufacturing: receptacle 3.7 W/m2, process 2.4 W/m2 gas +
+  1.05 W/m2 refrigeration). Say so in the delivery and ask for the machine list; never present them as the real process load.
+- Unnamed walkway spaces (user rule, Project A 21 Dec 2026): a door at each end -> Corridor (long) or Buffer Room (short, next to
+  a lift / production cell / stair / WC); both zone type Corridor.
